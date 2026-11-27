@@ -46,7 +46,7 @@
     },
     "footer": {
       "since": "Working since 1996. Kokand, Uzbekistan.",
-      "brands": "Mechta khozyayki / Beka orzusi · Eliseyskie krishki",
+      "brands": "Mechta khozyayki / Beka orzusi",
       "navTitle": "Sections",
       "partnersTitle": "Cooperation",
       "contactsTitle": "Contacts",
@@ -160,7 +160,7 @@
           "sub": "red and green",
           "altRed": "Twist-Off 82 lid, red",
           "altGreen": "Twist-Off 82 lid, green",
-          "for": "jars with an 82 threaded neck, closed by hand",
+          "for": "jars with an 82 threaded neck, closed by hand; for industrial use",
           "material": "canning tinplate EZhK",
           "outside": "single-colour lithography and lacquer",
           "inside": "lacquer",
@@ -318,6 +318,16 @@
     }
   },
   "products": {
+    "rubber": {
+      "eyebrow": "Raw material",
+      "title": "SKS-30 ARKPN rubber",
+      "alt": "SKS-30 ARKPN rubber bale in labelled film",
+      "desc": "Non-specified styrene-butadiene synthetic rubber. Made by low-temperature emulsion copolymerisation of butadiene and styrene, with a mix of disproportionated rosin and fatty acid soaps as the emulsifier.",
+      "useL": "Use",
+      "use": "various industries",
+      "packL": "Packing",
+      "pack": "bales wrapped in labelled 0.050 mm polyethylene film, then in four-ply paper bags"
+    },
     "meta": {
       "title": "Products: SKO lids, twist-off, sealing rings",
       "description": "ELIT KONSERVA catalogue: gold and lithographed SKO I-82 lids, twist-off 82, sealing rings. Private label from 500,000 pcs."
@@ -621,9 +631,17 @@
           "l": "Block",
           "v": "50 pcs"
         },
+        "outer": {
+          "l": "Outer coating",
+          "v": "gold lacquer"
+        },
+        "inner": {
+          "l": "Inner coating",
+          "v": "gold lacquer"
+        },
         "group": {
-          "l": "Group pack",
-          "v": "500 and 1,000 pcs"
+          "l": "Packing",
+          "v": "bag of 500"
         }
       },
       "imgAlt": "Yop-Yop lid block"

@@ -148,9 +148,8 @@ export default async function HomePage({ params }: Props) {
                   <Image src={LID_CUTOUT.sko34.src} width={LID_CUTOUT.sko34.width} height={LID_CUTOUT.sko34.height} alt={t("products.items.sko.alt")} sizes="(min-width: 1024px) 28vw, 90vw" />
                 </div>
               ) : p === "twist" ? (
-                <div className="h-ds__pic h-ds__pic--pair">
-                  <Image src={LID_CUTOUT.twistRed34.src} width={LID_CUTOUT.twistRed34.width} height={LID_CUTOUT.twistRed34.height} alt={t("products.items.twist.altRed")} sizes="(min-width: 1024px) 18vw, 60vw" />
-                  <Image src={LID_CUTOUT.twistGreen34.src} width={LID_CUTOUT.twistGreen34.width} height={LID_CUTOUT.twistGreen34.height} alt={t("products.items.twist.altGreen")} sizes="(min-width: 1024px) 18vw, 60vw" />
+                <div className="h-ds__pic h-ds__pic--one">
+                  <Image src={LID_CUTOUT.twistGreenHero.src} width={LID_CUTOUT.twistGreenHero.width} height={LID_CUTOUT.twistGreenHero.height} alt={t("products.items.twist.altGreen")} sizes="(min-width: 1024px) 28vw, 90vw" />
                 </div>
               ) : (
                 <div className="h-ds__pic h-ds__pic--photo">

@@ -92,6 +92,8 @@ export const PHOTO = {
   tubesTwist: { src: "/images/photos/tubes-twist.webp", width: 816, height: 456 },
   lithoMix: { src: "/images/photos/litho-mix.webp", width: 950, height: 650 },
   privateSko: { src: "/images/photos/private-label-sko.webp", width: 950, height: 650 },
+  /** Client photo of 27 Nov (SKS-30 ARKPN bale) re-shot with GPT Image 2.6, label checked; master in assets/generated/client-2026-11-27/. */
+  rubber: { src: "/images/photos/rubber-sks30-v2.webp", width: 1200, height: 896 },
   twistStack: { src: "/images/photos/twist-stack.webp", width: 950, height: 650 },
   twistTomato: { src: "/images/photos/twist-tomato.webp", width: 950, height: 650 },
   twistIttifoq: { src: "/images/photos/twist-ittifoq.webp", width: 950, height: 650 },

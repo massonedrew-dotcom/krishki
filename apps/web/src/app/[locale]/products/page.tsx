@@ -4,7 +4,7 @@ import { PageHero } from "@/components/blocks/page-hero";
 import { ProductGrid } from "@/components/blocks/product-grid";
 import { SectionHead } from "@/components/blocks/section-head";
 import { LeadCta } from "@/components/forms/lead-cta";
-import { Section, SpecTable } from "@/components/ui";
+import { Photo, Section, SpecTable } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
 import { PHOTO } from "@/lib/site";
 
@@ -80,6 +80,28 @@ export default async function ProductsPage({ params }: Props) {
                 values: [t(`compare.rows.${r}.sko`), t(`compare.rows.${r}.twist`)],
               }))}
             />
+          </div>
+        </div>
+      </Section>
+
+      <Section tone="white" labelledBy="rubber-title">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-x-10">
+          <div className="lg:col-span-5" data-reveal>
+            <Photo img={PHOTO.rubber} alt={t("rubber.alt")} sizes="(min-width: 1024px) 36vw, 90vw" card />
+          </div>
+          <div className="lg:col-span-7">
+            <SectionHead eyebrow={t("rubber.eyebrow")} title={t("rubber.title")} id="rubber-title" size="md" />
+            <p className="mt-6 max-w-[62ch]">{t("rubber.desc")}</p>
+            <dl className="mt-6 grid gap-4 sm:grid-cols-2">
+              <div className="border-t border-line pt-3">
+                <dt className="caption">{t("rubber.useL")}</dt>
+                <dd className="mt-1">{t("rubber.use")}</dd>
+              </div>
+              <div className="border-t border-line pt-3">
+                <dt className="caption">{t("rubber.packL")}</dt>
+                <dd className="mt-1">{t("rubber.pack")}</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </Section>
