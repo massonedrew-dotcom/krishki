@@ -29,6 +29,13 @@ class Settings(BaseSettings):
     telegram_topic_services: int | None = None
     smtp_url: SecretStr | None = None
     lead_fallback_email: str | None = None
+    # Encrypts TOTP secrets and signs CSRF tokens. Without it the admin API answers 503.
+    admin_secret_key: SecretStr | None = None
+    # Next.js endpoint called after publishing; without it the site catches up on its own timer.
+    revalidate_url: str | None = None
+    revalidate_secret: SecretStr | None = None
+    # Uploaded photos. In Docker this is a named volume, see infra/docker-compose.yml.
+    media_dir: str = "media"
 
     @field_validator(
         "site_key",
@@ -44,6 +51,9 @@ class Settings(BaseSettings):
         "telegram_topic_services",
         "smtp_url",
         "lead_fallback_email",
+        "admin_secret_key",
+        "revalidate_url",
+        "revalidate_secret",
         mode="before",
     )
     @classmethod

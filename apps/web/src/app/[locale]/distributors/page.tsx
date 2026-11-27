@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import Image from "next/image";
 import { PageHero } from "@/components/blocks/page-hero";
 import { LeadForm } from "@/components/forms/lead-form";
 import { SectionHead } from "@/components/blocks/section-head";
 import { Link } from "@/i18n/navigation";
 import { ButtonLink, Container, Marquee, Section } from "@/components/ui";
+import { SiteImage } from "@/components/ui/site-image";
 import { pageMetadata } from "@/lib/seo";
 import { PARTNERS, TUBE_V2 } from "@/lib/site";
 
@@ -61,7 +61,7 @@ export default async function DistributorsPage({ params }: Props) {
             {/* Inner grid keeps the tubes out of `.frame > img`, which would stretch and crop them. */}
             <div className="grid h-full grid-cols-4 items-end gap-3 px-6 pb-6 pt-8 md:gap-5">
               {[TUBE_V2.skoMechta, TUBE_V2.twistGreen, TUBE_V2.moyaMechta, TUBE_V2.rosa].map((img, i) => (
-                <Image
+                <SiteImage
                   key={img.src}
                   src={img.src}
                   width={img.width}

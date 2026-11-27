@@ -23,5 +23,9 @@ assets/generated/
 .next-review/
 .next-fe/
 .next-3d/
+.next-admin/
+.next-admin-build/
+.next-pages/
+apps/api/media/
 research_notes/
 reports/

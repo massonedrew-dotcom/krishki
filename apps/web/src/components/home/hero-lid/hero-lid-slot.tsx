@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
+import { SiteImage } from "@/components/ui/site-image";
 import { ACCORDION_LAYER_WIDTH, ACCORDION_LAYERS, type AccordionLayerKey, type Img, LID_CUTOUT } from "@/lib/site";
 import styles from "./hero-lid-slot.module.css";
 import { HERO_LID_ID } from "./store";
@@ -45,7 +46,7 @@ export function HeroLidSlot({ alts, accordion, step = 0, open = 0, id = HERO_LID
       style={{ "--open": apart.toFixed(3) } as CSSProperties}
     >
       {PHOTOS.map((img, s) => (
-        <Image
+        <SiteImage
           key={img.src}
           src={img.src}
           width={img.width}

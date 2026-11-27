@@ -1,6 +1,8 @@
-import Image from "next/image";
+"use client";
+
 import { cx } from "@/lib/cx";
 import type { Img } from "@/lib/site";
+import { SiteImage, useSiteImg } from "./site-image";
 
 type Props = {
   img: Img;
@@ -19,13 +21,14 @@ type Props = {
 
 /** Rounded media frame around next/image. Parallax is applied by the GSAP engine on [data-parallax]. */
 export function Photo({ img, alt, sizes, className, ratio, card, priority, parallax, contain, imgClassName }: Props) {
+  const shown = useSiteImg(img);
   return (
     <div
       className={cx("frame", card && "frame--card", ratio === "fill" && "frame--fill", className)}
-      style={ratio === "fill" ? undefined : { aspectRatio: ratio ?? `${img.width} / ${img.height}` }}
+      style={ratio === "fill" ? undefined : { aspectRatio: ratio ?? `${shown.width} / ${shown.height}` }}
       data-parallax-wrap={parallax ? "" : undefined}
     >
-      <Image
+      <SiteImage
         src={img.src}
         width={img.width}
         height={img.height}

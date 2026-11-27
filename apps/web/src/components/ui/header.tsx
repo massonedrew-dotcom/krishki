@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { PRIMARY_PHONE } from "@/lib/contacts";
+import { getContacts } from "@/lib/content/source";
 import { AUDIENCE_NAV, NAV, ORDER_HREF } from "@/lib/site";
 import { ButtonLink } from "./button";
 import { Container } from "./section";
@@ -22,7 +22,8 @@ export async function Header() {
     short: t(`lang.${code}.short`),
     name: t(`lang.${code}.name`),
   }));
-  const phoneLabel = t("header.phoneLabel", { phone: PRIMARY_PHONE.display });
+  const { primaryPhone } = await getContacts();
+  const phoneLabel = t("header.phoneLabel", { phone: primaryPhone.display });
 
   return (
     <>
@@ -34,11 +35,11 @@ export async function Header() {
         <MainNav items={items} label={t("nav.mainLabel")} className="hidden xl:block" listClassName="gap-0" />
         <div className="ml-auto flex items-center gap-2 sm:gap-3">
           <a
-            href={PRIMARY_PHONE.href}
+            href={primaryPhone.href}
             className="tnum hidden min-h-11 items-center whitespace-nowrap font-semibold text-ink-950 no-underline 2xl:inline-flex"
             aria-label={phoneLabel}
           >
-            {PRIMARY_PHONE.display}
+            {primaryPhone.display}
           </a>
           <MainNav
             items={audience}

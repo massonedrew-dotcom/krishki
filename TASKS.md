@@ -43,7 +43,7 @@
 |---|--------|-------|-----------|---------------|
 | 6 | Стена 50 крышек (drei Instances, атлас, фильтры, мобильная сетка) | threed-dev | 3a, 4, сканы дизайнов | ≥ 45 fps на среднем Android, доступна как список кнопок |
 | 7 | Прелоадер liquid-logo (лицензия PolyForm Shield подтверждена) | threed-dev | SVG-логотип | ≤ 2 с, пропуск на повторе |
-| 13 | Админка, медиа-пайплайн (prompts/09, ADR 0005) | architect → backend-dev → frontend-dev → security-reviewer | 8, 10 | загрузка текстуры видна на сайте за 60 с, security без Critical/High |
+| 13 | Админка, медиа-пайплайн (docs/plans/admin-editor.md, ADR 0005). В работе с 2 ноя, ветка feat/admin-editor, по просьбе клиента раньше фазы 2: тексты, контакты, фото, заявки и история готовы локально; дальше ревью и инструкция | lead → security-reviewer | 8, 10 | правка видна на сайте за 60 с, security без Critical/High |
 | 15 | Лендинги СКО/Твист-офф × страны СНГ, страницы /designs/[slug], услуги, private label, FAQ | frontend-dev + qa-seo | 10, данные от клиента | qa-seo без fail, страницы в sitemap |
 
 ## Блокеры от клиента (сроки — docs/timeline.md)

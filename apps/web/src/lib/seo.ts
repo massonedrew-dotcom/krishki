@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { LOCALES } from "@krishki/shared";
-import { EMAIL, FACEBOOK, INSTAGRAM, PHONES, TELEGRAM } from "./contacts";
+import type { Contacts } from "./contacts";
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://elit-konserva.com";
 
@@ -13,7 +13,7 @@ const OG_IMAGE = "/og/og-default.jpg";
  * schema.org Organization for the home page. Facts only from docs/content-inventory.md and lib/contacts.ts.
  * TODO(client): legal/production address confirmed in writing (brief #15, #17), INN.
  */
-export function organizationJsonLd(): Record<string, unknown> {
+export function organizationJsonLd(contacts: Contacts): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -22,8 +22,8 @@ export function organizationJsonLd(): Record<string, unknown> {
     url: SITE_URL,
     logo: `${SITE_URL}/images/brand/mechta-khozyayki-v2-600.webp`,
     foundingDate: "1996",
-    email: EMAIL,
-    telephone: PHONES.map((p) => p.href.replace("tel:", "")),
+    email: contacts.email,
+    telephone: contacts.phones.map((p) => p.href.replace("tel:", "")),
     address: {
       "@type": "PostalAddress",
       streetAddress: "ул. Кипчок Арик, 98 А",
@@ -31,7 +31,7 @@ export function organizationJsonLd(): Record<string, unknown> {
       addressRegion: "Ферганская область",
       addressCountry: "UZ",
     },
-    sameAs: [INSTAGRAM.href, TELEGRAM.href, FACEBOOK.href],
+    sameAs: [contacts.instagram, contacts.telegram, contacts.facebook].flatMap((s) => (s ? [s.href] : [])),
   };
 }
 

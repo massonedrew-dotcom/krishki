@@ -46,7 +46,7 @@
     },
     "footer": {
       "since": "1996-yildan buyon ishlaymiz. Qoʻqon, Oʻzbekiston.",
-      "brands": "Mechta khozyayki / Beka orzusi · Eliseyskie krishki",
+      "brands": "Mechta khozyayki / Beka orzusi",
       "navTitle": "Boʻlimlar",
       "partnersTitle": "Hamkorlik",
       "contactsTitle": "Aloqa",
@@ -160,7 +160,7 @@
           "sub": "qizil va yashil",
           "altRed": "Twist-Off 82 qopqogʻi, qizil",
           "altGreen": "Twist-Off 82 qopqogʻi, yashil",
-          "for": "82 rezbali boʻyinli bankalar, qoʻlda yopiladi",
+          "for": "82 rezbali boʻyinli bankalar, qoʻlda yopiladi; ishlab chiqarish ehtiyojlari uchun",
           "material": "konserva tunukasi EZhK",
           "outside": "bir rangli litografiya va lak",
           "inside": "lak",
@@ -318,6 +318,16 @@
     }
   },
   "products": {
+    "rubber": {
+      "eyebrow": "Xomashyo",
+      "title": "SKS-30 ARKPN kauchuki",
+      "alt": "Markalangan plyonkadagi SKS-30 ARKPN kauchuk briketi",
+      "desc": "Sintetik butadien-stirol kauchuki, spetsifikatsiyalanmagan. Butadien va stirolni past haroratda emulsiyada birgalikda polimerlash orqali olinadi; emulgator — disproporsiyalangan kanifol va yog‘ kislotalari sovunlari aralashmasi.",
+      "useL": "Qo‘llanilishi",
+      "use": "sanoatning turli sohalari",
+      "packL": "Qadoq",
+      "pack": "briketlar 0,050 mm markalangan polietilen plyonkada, so‘ng to‘rt qavatli qog‘oz qoplarda"
+    },
     "meta": {
       "title": "Mahsulotlar: SKO, twist-off qopqoqlari, halqalar",
       "description": "ELIT KONSERVA katalogi: oltin va litografiyali SKO I-82 qopqoqlari, twist-off 82, zichlovchi halqalar. Oʻz brendingiz ostida 500 000 donadan."
@@ -621,9 +631,17 @@
           "l": "Blok",
           "v": "50 dona"
         },
+        "outer": {
+          "l": "Tashqi qoplama",
+          "v": "zarhal lak"
+        },
+        "inner": {
+          "l": "Ichki qoplama",
+          "v": "zarhal lak"
+        },
         "group": {
-          "l": "Guruh oʻrama",
-          "v": "500 va 1 000 dona"
+          "l": "Qadoq",
+          "v": "qop 500 dona"
         }
       },
       "imgAlt": "Yop-Yop qopqoqlari bloki"
