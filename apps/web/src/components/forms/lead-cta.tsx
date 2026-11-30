@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Container, Eyebrow } from "@/components/ui/section";
 import { SplitText } from "@/components/ui/split-text";
-import { PHONES, TELEGRAM, WHATSAPP } from "@/lib/contacts";
+import { OFFICE_PHONE, PHONES, TELEGRAM, WHATSAPP } from "@/lib/contacts";
 import { LeadForm, type LeadFormProps } from "./lead-form";
 
 type Props = LeadFormProps & {
@@ -13,7 +13,7 @@ type Props = LeadFormProps & {
 export async function LeadCta({ id = "lead-form", defaultDirection, defaultProduct }: Props) {
   const t = await getTranslations("form");
   const tc = await getTranslations("common");
-  const primary = PHONES[0];
+  const phones = [PHONES[0], OFFICE_PHONE];
 
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="surface-azure grain py-[var(--section-y)]">
@@ -25,11 +25,13 @@ export async function LeadCta({ id = "lead-form", defaultDirection, defaultProdu
             {t("lead")}
           </p>
           <ul className="mt-4 grid gap-1 text-18" data-reveal>
-            <li>
-              <a href={primary.href} className="tnum inline-flex min-h-11 items-center font-semibold text-white">
-                {primary.display}
-              </a>
-            </li>
+            {phones.map((p) => (
+              <li key={p.href}>
+                <a href={p.href} className="tnum inline-flex min-h-11 items-center font-semibold text-white">
+                  {p.display}
+                </a>
+              </li>
+            ))}
             <li className="flex gap-6">
               <a href={WHATSAPP.href} className="link inline-flex min-h-11 items-center">
                 {tc("contacts.whatsapp")}
