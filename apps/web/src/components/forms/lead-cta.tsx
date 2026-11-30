@@ -13,7 +13,8 @@ type Props = LeadFormProps & {
 export async function LeadCta({ id = "lead-form", defaultDirection, defaultProduct }: Props) {
   const t = await getTranslations("form");
   const tc = await getTranslations("common");
-  const { primaryPhone: primary, telegram, whatsapp } = await getContacts();
+  const { primaryPhone, officePhone, telegram, whatsapp } = await getContacts();
+  const phones = officePhone ? [primaryPhone, officePhone] : [primaryPhone];
 
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="surface-azure grain py-[var(--section-y)]">
@@ -25,11 +26,13 @@ export async function LeadCta({ id = "lead-form", defaultDirection, defaultProdu
             {t("lead")}
           </p>
           <ul className="mt-4 grid gap-1 text-18" data-reveal>
-            <li>
-              <a href={primary.href} className="tnum inline-flex min-h-11 items-center font-semibold text-white">
-                {primary.display}
-              </a>
-            </li>
+            {phones.map((p) => (
+              <li key={p.href}>
+                <a href={p.href} className="tnum inline-flex min-h-11 items-center font-semibold text-white">
+                  {p.display}
+                </a>
+              </li>
+            ))}
             <li className="flex gap-6">
               {whatsapp ? (
                 <a href={whatsapp.href} className="link inline-flex min-h-11 items-center">

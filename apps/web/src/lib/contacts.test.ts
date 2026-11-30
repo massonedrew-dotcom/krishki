@@ -4,7 +4,8 @@ import { buildContacts, CONTACT_DEFAULTS } from "./contacts";
 describe("buildContacts", () => {
   it("uses the defaults when nothing changed", () => {
     const contacts = buildContacts();
-    expect(contacts.phones).toHaveLength(2);
+    expect(contacts.phones).toHaveLength(3);
+    expect(contacts.officePhone).toEqual({ display: "+998 97 590-88-22", href: "tel:+998975908822" });
     expect(contacts.primaryPhone).toEqual({ display: "+998 99 033-33-09", href: "tel:+998990333309" });
     expect(contacts.email).toBe(CONTACT_DEFAULTS["contact.email"]);
     expect(contacts.telegram).toEqual({ handle: "@krishki_uz", href: "https://t.me/krishki_uz" });
@@ -25,7 +26,7 @@ describe("buildContacts", () => {
       "contact.telegram": "",
       "contact.whatsapp": "",
     });
-    expect(contacts.phones).toHaveLength(1);
+    expect(contacts.phones).toHaveLength(2);
     expect(contacts.facebook).toBeNull();
     expect(contacts.telegram).toBeNull();
     expect(contacts.whatsapp).toBeNull();

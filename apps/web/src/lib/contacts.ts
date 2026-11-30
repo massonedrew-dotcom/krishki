@@ -5,7 +5,8 @@
 export const CONTACT_DEFAULTS = {
   "contact.phone1": "+998 99 033-33-09",
   "contact.phone2": "+998 91 152-42-03",
-  "contact.phone3": "",
+  // office line (client, 30 Nov 2026)
+  "contact.phone3": "+998 97 590-88-22",
   "contact.email": "info@krishki.uz",
   "contact.telegram": "https://t.me/krishki_uz",
   "contact.whatsapp": "https://wa.me/998990333309",
@@ -22,6 +23,8 @@ type Social = { handle: string; href: string };
 export type Contacts = {
   phones: Phone[];
   primaryPhone: Phone;
+  /** Office line (phone3), shown next to the primary phone in the lead block. */
+  officePhone: Phone | null;
   email: string;
   telegram: Social | null;
   whatsapp: { href: string } | null;
@@ -57,10 +60,12 @@ export function buildContacts(values: Readonly<Record<string, string>> = {}): Co
     .map((name) => field(values, name, PHONE))
     .filter((display) => display !== "")
     .map(phone);
+  const office = field(values, "contact.phone3", PHONE);
   const whatsapp = field(values, "contact.whatsapp", WHATSAPP);
   return {
     phones,
     primaryPhone: phones[0] ?? phone(CONTACT_DEFAULTS["contact.phone1"]),
+    officePhone: office ? phone(office) : null,
     email: field(values, "contact.email", EMAIL) || CONTACT_DEFAULTS["contact.email"],
     telegram: social(field(values, "contact.telegram", TELEGRAM), TELEGRAM, "@"),
     whatsapp: whatsapp ? { href: whatsapp } : null,
