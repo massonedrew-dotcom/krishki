@@ -180,6 +180,19 @@ class LeadNotifier:
                     await self._sleep(BASE_DELAY_S * 2 ** (attempt - 1))
         return None
 
+    async def alert_admin(self, text: str) -> None:
+        """Best-effort notice to the admin chat. Never raises; text must contain no PII."""
+        admin = self._settings.telegram_admin_chat
+        if self._sender is None or not admin:
+            return
+        try:
+            await self._sender.send(admin, _e(text), None)
+        except Exception as exc:
+            log.error(
+                "admin alert failed",
+                extra={"event": "admin_alert_failed", "exc_type": type(exc).__name__},
+            )
+
     async def _on_final_failure(self, lead: Lead) -> None:
         log.error(
             "telegram delivery failed, lead saved",

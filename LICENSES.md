@@ -36,8 +36,7 @@ Made on the client's Higgsfield account (plan Lite); per Higgsfield terms, outpu
 | `apps/web/public/images/tubes/v2/*.webp` (7 tubes) | GPT Image 2.5 high, 2K | client tube photos in `apps/web/public/images/tubes/` | fine print the model invented (a Russian producer, an Ivanovo address, a GOST number, a slogan) removed by Nano Banana inpaint + local blend; label brand text unchanged |
 | `apps/web/public/images/brand/mechta-khozyayki-v2-*.webp` | GPT Image 2.5 high, 2K, transparent | old-site `logo.png` (260×150) | trimmed; a redraw of the client's own wordmark, a vector master is still TODO(client) |
 | `apps/web/public/images/lids/live/*.webp` (SKO, Twist-off red/green, rings; 14 views, 2026-10-27) | GPT Image 2.5: low on chroma green/blue, high/medium on transparent | `lids/sko-34`, `lids/twist-{red,green}-34`, `photos/rings` (all client-derived) | backdrop keyed out and trimmed locally (sharp); no text on the objects |
-| `apps/web/public/images/lids/twist-green-hero-cut.webp`, `lids/rings-hero-v2-cut.webp` (2026-11-13) | Nano Banana 2.1, 2K, on flat magenta; the lid also had its window glare removed | client photos of a green Twist-Off lid and a wikel ring (chat, 13 Nov) | magenta keyed out, despilled and trimmed locally (sharp); masters in `assets/generated/client-2026-11-13/` |
-| `apps/web/public/images/tubes/v2/yop-yop-{600,1200}.webp` (2026-11-13) | Nano Banana 2.1, 2K | client Yop-Yop label (chat, 13 Nov; the .cdr master stays with the client) + our Rosa block as the shape reference | trimmed locally; the model re-drew the label fine print, which is not legible at site size; master in `assets/generated/client-2026-11-13/` |
+| `apps/web/public/images/lids/twist-green-hero-cut.webp`, `lids/rings-hero-v2-cut.webp` (2026-11-13) | Nano Banana 2.1, 2K, on flat magenta | client photos of a green Twist-Off lid and a wikel ring (chat, 13 Nov) | magenta keyed out, despilled and trimmed locally (sharp); masters in `assets/generated/client-2026-11-13/` |
 | `apps/web/public/images/photos/tubes-elisey-cut.webp` | Higgsfield background remover | client photo `photos/tubes-elisey.webp` | trimmed |
 | `apps/web/public/images/partners/cut/*.webp` (7 partner logos, 2026-10-28) | none (local edit) | `images/partners/*.webp` (client-approved use, see above) | white ground keyed out and trimmed locally (sharp); logo artwork unchanged |
 Masters (PNG) live in `assets/generated/` (git-ignored).
@@ -57,6 +56,9 @@ Masters (PNG) live in `assets/generated/` (git-ignored).
 | aiogram 3.31.0 (pulls aiohttp, Apache-2.0) | MIT | Yes |
 | phonenumbers 9.0.41 | Apache-2.0 | Yes |
 | testcontainers[postgres] 4.15.0 (dev only) | Apache-2.0 | Yes |
+| argon2-cffi, pyotp (admin login, checked 2026-11-02) | MIT | Yes |
+| cryptography (admin login, checked 2026-11-02) | Apache-2.0 / BSD-3-Clause | Yes |
+| Pillow (admin photo upload, checked 2026-11-03) | MIT-CMU | Yes |
 
 ## Fonts and frontend dev tools (task 2, checked 2026-10-16)
 | Item | License | Commercial use | Notes |

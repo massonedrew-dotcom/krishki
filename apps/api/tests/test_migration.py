@@ -67,4 +67,4 @@ def test_alembic_has_single_head() -> None:
         check=True,
     )
     assert out.stdout.count("(head)") == 1
-    assert "0001_leads" in out.stdout
+    assert "0002_admin" in out.stdout

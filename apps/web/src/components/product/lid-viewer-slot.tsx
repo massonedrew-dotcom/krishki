@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { SiteImage } from "@/components/ui/site-image";
 import type { Img } from "@/lib/site";
 
 /**
@@ -12,7 +12,7 @@ export function LidViewerSlot({ img, alt }: { img: Img; alt: string }) {
     <div data-slot="lid-viewer" className="relative mx-auto aspect-square w-full max-w-[30rem]">
       <div aria-hidden="true" className="lid-disc absolute inset-0" />
       <div aria-hidden="true" className="absolute inset-x-[16%] bottom-[16%] h-[8%] rounded-lid bg-ink-950/25 blur-xl" />
-      <Image
+      <SiteImage
         src={img.src}
         width={img.width}
         height={img.height}

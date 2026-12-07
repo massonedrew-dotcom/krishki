@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/blocks/page-hero";
 import { LeadForm } from "@/components/forms/lead-form";
 import { Section } from "@/components/ui";
-import { EMAIL, FACEBOOK, INSTAGRAM, PHONES, TELEGRAM, WHATSAPP } from "@/lib/contacts";
+import { getContacts } from "@/lib/content/source";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -19,6 +19,7 @@ export default async function ContactsPage({ params }: Props) {
   const t = await getTranslations("contacts");
   const tc = await getTranslations("common");
   const tf = await getTranslations("form");
+  const { phones, email, telegram, whatsapp, instagram, facebook } = await getContacts();
 
   const linkCls = "inline-flex min-h-11 items-center text-ink-950 no-underline hover:text-azure-700";
 
@@ -42,39 +43,53 @@ export default async function ContactsPage({ params }: Props) {
           <div>
             <dt className="caption border-b border-line pb-3">{t("phones")}</dt>
             <dd className="tnum mt-3 grid gap-1 font-display text-28 font-semibold">
-              {PHONES.map((p) => (
+              {phones.map((p) => (
                 <a key={p.href} href={p.href} className={linkCls}>
                   {p.display}
                 </a>
               ))}
             </dd>
           </div>
-          <div>
-            <dt className="caption border-b border-line pb-3">{t("messengers")}</dt>
-            <dd className="mt-3 grid gap-1 font-display text-28 font-semibold">
-              <a href={WHATSAPP.href} className={linkCls}>
-                {tc("contacts.whatsapp")}
-              </a>
-              <a href={TELEGRAM.href} className={linkCls}>
-                {tc("contacts.telegram")}
-              </a>
-              <span className="mt-2 text-14 font-normal text-fg-muted">{TELEGRAM.handle}</span>
-            </dd>
-          </div>
+          {whatsapp || telegram ? (
+            <div>
+              <dt className="caption border-b border-line pb-3">{t("messengers")}</dt>
+              <dd className="mt-3 grid gap-1 font-display text-28 font-semibold">
+                {whatsapp ? (
+                  <a href={whatsapp.href} className={linkCls}>
+                    {tc("contacts.whatsapp")}
+                  </a>
+                ) : null}
+                {telegram ? (
+                  <>
+                    <a href={telegram.href} className={linkCls}>
+                      {tc("contacts.telegram")}
+                    </a>
+                    <span className="mt-2 text-14 font-normal text-fg-muted">{telegram.handle}</span>
+                  </>
+                ) : null}
+              </dd>
+            </div>
+          ) : null}
           <div>
             <dt className="caption border-b border-line pb-3">{t("email")}</dt>
             <dd className="mt-3 grid gap-1 font-display text-22 font-semibold">
-              <a href={`mailto:${EMAIL}`} className={linkCls}>
-                {EMAIL}
+              <a href={`mailto:${email}`} className={linkCls}>
+                {email}
               </a>
-              <div className="mt-6 flex gap-5 text-16 font-normal">
-                <a href={INSTAGRAM.href} className="link inline-flex min-h-11 items-center">
-                  {tc("contacts.instagram")}
-                </a>
-                <a href={FACEBOOK.href} className="link inline-flex min-h-11 items-center">
-                  {tc("contacts.facebook")}
-                </a>
-              </div>
+              {instagram || facebook ? (
+                <div className="mt-6 flex gap-5 text-16 font-normal">
+                  {instagram ? (
+                    <a href={instagram.href} className="link inline-flex min-h-11 items-center">
+                      {tc("contacts.instagram")}
+                    </a>
+                  ) : null}
+                  {facebook ? (
+                    <a href={facebook.href} className="link inline-flex min-h-11 items-center">
+                      {tc("contacts.facebook")}
+                    </a>
+                  ) : null}
+                </div>
+              ) : null}
             </dd>
           </div>
           <div>

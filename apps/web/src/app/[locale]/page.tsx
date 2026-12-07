@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LeadForm } from "@/components/forms/lead-form";
 import { HERO_STEPS } from "@/components/home/hero-lid";
 import { HeroSteps } from "@/components/home/hero-steps";
 import { HomeScroll } from "@/components/home/home-scroll";
 import { ButtonLink, Container, Marquee, Section, SplitText } from "@/components/ui";
+import { SiteImage } from "@/components/ui/site-image";
 import { Link } from "@/i18n/navigation";
+import { getContacts } from "@/lib/content/source";
 import { organizationJsonLd, pageMetadata } from "@/lib/seo";
 import { LID_CUTOUT, ORDER_HREF, PARTNERS, PHOTO, TUBE_V2 } from "@/lib/site";
 
@@ -69,8 +70,8 @@ export default async function HomePage({ params }: Props) {
   const tf = await getTranslations("form");
   const tc = await getTranslations("common");
 
-  // constant JSON from our own facts; "<" escaped so it can never close the script tag
-  const jsonLd = JSON.stringify(organizationJsonLd()).replace(/</g, String.raw`\u003c`);
+  // JSON from our own facts and validated contacts; "<" escaped so it can never close the script tag
+  const jsonLd = JSON.stringify(organizationJsonLd(await getContacts())).replace(/</g, String.raw`\u003c`);
 
   return (
     <>
@@ -145,15 +146,15 @@ export default async function HomePage({ params }: Props) {
             <article key={p} className="h-ds__col" aria-labelledby={`ds-${p}`}>
               {p === "sko" ? (
                 <div className="h-ds__pic h-ds__pic--one">
-                  <Image src={LID_CUTOUT.sko34.src} width={LID_CUTOUT.sko34.width} height={LID_CUTOUT.sko34.height} alt={t("products.items.sko.alt")} sizes="(min-width: 1024px) 28vw, 90vw" />
+                  <SiteImage src={LID_CUTOUT.sko34.src} width={LID_CUTOUT.sko34.width} height={LID_CUTOUT.sko34.height} alt={t("products.items.sko.alt")} sizes="(min-width: 1024px) 28vw, 90vw" />
                 </div>
               ) : p === "twist" ? (
                 <div className="h-ds__pic h-ds__pic--one">
-                  <Image src={LID_CUTOUT.twistGreenHero.src} width={LID_CUTOUT.twistGreenHero.width} height={LID_CUTOUT.twistGreenHero.height} alt={t("products.items.twist.altGreen")} sizes="(min-width: 1024px) 28vw, 90vw" />
+                  <SiteImage src={LID_CUTOUT.twistGreenHero.src} width={LID_CUTOUT.twistGreenHero.width} height={LID_CUTOUT.twistGreenHero.height} alt={t("products.items.twist.altGreen")} sizes="(min-width: 1024px) 28vw, 90vw" />
                 </div>
               ) : (
                 <div className="h-ds__pic h-ds__pic--photo">
-                  <Image src={PHOTO.rings.src} width={PHOTO.rings.width} height={PHOTO.rings.height} alt={t("products.items.ring.alt")} sizes="(min-width: 1024px) 28vw, 90vw" />
+                  <SiteImage src={PHOTO.rings.src} width={PHOTO.rings.width} height={PHOTO.rings.height} alt={t("products.items.ring.alt")} sizes="(min-width: 1024px) 28vw, 90vw" />
                 </div>
               )}
               <h3 id={`ds-${p}`}>
@@ -200,7 +201,7 @@ export default async function HomePage({ params }: Props) {
               {STATIONS.map((s, i) => (
                 <li key={s.key} className={`h-st${s.gold ? " h-st--gold" : ""}`}>
                   <span className="h-st__node tnum" aria-hidden="true">
-                    <Image src={LID_CUTOUT.skoTop.src} width={LID_CUTOUT.skoTop.width} height={LID_CUTOUT.skoTop.height} alt="" sizes="5rem" />
+                    <SiteImage src={LID_CUTOUT.skoTop.src} width={LID_CUTOUT.skoTop.width} height={LID_CUTOUT.skoTop.height} alt="" sizes="5rem" />
                     <span>{String(i + 1).padStart(2, "0")}</span>
                   </span>
                   <h3>{t(`factory.stations.${s.key}.t`)}</h3>
@@ -263,7 +264,7 @@ export default async function HomePage({ params }: Props) {
             <li key={b.key}>
               <figure className="h-tube">
                 <div className="h-tube__pic">
-                  <Image src={b.img.src} fill alt={t(`brands.items.${b.key}.alt`)} sizes="(min-width: 1024px) 18vw, 62vw" />
+                  <SiteImage src={b.img.src} fill alt={t(`brands.items.${b.key}.alt`)} sizes="(min-width: 1024px) 18vw, 62vw" />
                 </div>
                 <figcaption>
                   <b>{t(`brands.items.${b.key}.n`)}</b>
@@ -288,7 +289,7 @@ export default async function HomePage({ params }: Props) {
             <article key={k} className="h-frame h-frame--row" data-reveal>
               <div className="h-frame__in">
                 <div className="h-frame__pic">
-                  <Image
+                  <SiteImage
                     src={k === "lacquer" ? PHOTO.lithoMix.src : PHOTO.privateSko.src}
                     fill
                     alt={t(`services.items.${k}.alt`)}

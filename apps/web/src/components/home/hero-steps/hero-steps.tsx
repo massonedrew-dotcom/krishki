@@ -21,7 +21,7 @@ export type HeroStepsProps = {
 };
 
 /** Desktop: the whole hero grid is sticky (home.css); below it only the step block is. */
-const DESKTOP = "(min-width: 64rem)";
+const DESKTOP = "(min-width: 80rem)";
 const pad = (n: number) => String(n).padStart(2, "0");
 
 /**

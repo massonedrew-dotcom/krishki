@@ -11,8 +11,17 @@ from app.core.config import Settings, get_settings
 from app.core.errors import ApiError
 from app.core.logging import setup_logging
 from app.db.session import make_engine, make_sessionmaker
-from app.routers import health, leads
+from app.routers import (
+    admin_auth,
+    admin_content,
+    admin_leads,
+    admin_site,
+    content,
+    health,
+    leads,
+)
 from app.services.mailer import Mailer
+from app.services.revalidate import SiteRevalidator
 from app.services.telegram import AiogramSender, LeadNotifier, MessageSender
 from app.services.turnstile import TurnstileVerifier
 
@@ -86,6 +95,7 @@ def create_app(
     app.state.sessionmaker = sessionmaker
     app.state.turnstile = turnstile or TurnstileVerifier(settings)
     app.state.notifier = LeadNotifier(settings, sessionmaker, sender, mailer)
+    app.state.revalidator = SiteRevalidator(settings)
 
     if settings.cors_origins:
         app.add_middleware(
@@ -100,6 +110,11 @@ def create_app(
     app.add_exception_handler(RequestValidationError, validation_exception_handler)
     app.include_router(health.router)
     app.include_router(leads.router)
+    app.include_router(content.router)
+    app.include_router(admin_auth.router)
+    app.include_router(admin_content.router)
+    app.include_router(admin_site.router)
+    app.include_router(admin_leads.router)
     return app
 
 

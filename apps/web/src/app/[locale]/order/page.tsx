@@ -5,7 +5,7 @@ import { SectionHead } from "@/components/blocks/section-head";
 import { Steps } from "@/components/blocks/steps";
 import { LeadForm } from "@/components/forms/lead-form";
 import { Section } from "@/components/ui";
-import { PHONES, TELEGRAM, WHATSAPP } from "@/lib/contacts";
+import { getContacts } from "@/lib/content/source";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -24,6 +24,7 @@ export default async function OrderPage({ params }: Props) {
   const tf = await getTranslations("form");
   const tc = await getTranslations("common");
   const tk = await getTranslations("contacts");
+  const { phones, telegram, whatsapp } = await getContacts();
 
   const linkCls = "inline-flex min-h-11 items-center text-ink-950 no-underline hover:text-azure-700";
 
@@ -70,25 +71,33 @@ export default async function OrderPage({ params }: Props) {
             <div>
               <dt className="caption border-b border-line pb-3">{tk("phones")}</dt>
               <dd className="tnum mt-3 grid gap-1 font-display text-28 font-semibold">
-                {PHONES.map((p) => (
+                {phones.map((p) => (
                   <a key={p.href} href={p.href} className={linkCls}>
                     {p.display}
                   </a>
                 ))}
               </dd>
             </div>
-            <div>
-              <dt className="caption border-b border-line pb-3">{tk("messengers")}</dt>
-              <dd className="mt-3 grid gap-1 font-display text-28 font-semibold">
-                <a href={WHATSAPP.href} className={linkCls}>
-                  {tc("contacts.whatsapp")}
-                </a>
-                <a href={TELEGRAM.href} className={linkCls}>
-                  {tc("contacts.telegram")}
-                </a>
-                <span className="mt-2 text-14 font-normal text-fg-muted">{TELEGRAM.handle}</span>
-              </dd>
-            </div>
+            {whatsapp || telegram ? (
+              <div>
+                <dt className="caption border-b border-line pb-3">{tk("messengers")}</dt>
+                <dd className="mt-3 grid gap-1 font-display text-28 font-semibold">
+                  {whatsapp ? (
+                    <a href={whatsapp.href} className={linkCls}>
+                      {tc("contacts.whatsapp")}
+                    </a>
+                  ) : null}
+                  {telegram ? (
+                    <>
+                      <a href={telegram.href} className={linkCls}>
+                        {tc("contacts.telegram")}
+                      </a>
+                      <span className="mt-2 text-14 font-normal text-fg-muted">{telegram.handle}</span>
+                    </>
+                  ) : null}
+                </dd>
+              </div>
+            ) : null}
           </dl>
         </div>
       </Section>

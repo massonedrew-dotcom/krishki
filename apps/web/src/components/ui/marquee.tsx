@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import type { Img } from "@/lib/site";
+import { SiteImage } from "./site-image";
 
 type Item = { key: string; name: string; img: Img };
 
@@ -140,7 +140,7 @@ export function Marquee({ items, label, pauseLabel, playLabel }: Props) {
     <ul className="marquee__group" aria-hidden={hidden || undefined} role={hidden ? "presentation" : undefined}>
       {items.map((p) => (
         <li key={p.key} className="marquee__item">
-          <Image
+          <SiteImage
             src={p.img.src}
             width={p.img.width}
             height={p.img.height}

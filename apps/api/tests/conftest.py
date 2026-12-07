@@ -16,12 +16,20 @@ os.environ.setdefault("DATABASE_URL", "postgresql+asyncpg://test:test@localhost:
 
 from app.core.config import Settings  # noqa: E402
 from app.main import create_app  # noqa: E402
+from app.models.admin import (  # noqa: E402
+    Admin,
+    AdminSession,
+    AuditLog,
+    ContentOverride,
+    LoginAttempt,
+)
 from app.models.lead import Lead, LeadEvent  # noqa: E402
 from app.services.mailer import Mailer  # noqa: E402
 from app.services.telegram import LeadNotifier  # noqa: E402
 
 API_DIR = Path(__file__).resolve().parent.parent
 SITE_KEY = "test-site-key-0123456789"
+ADMIN_SECRET = "test-admin-secret-0123456789"
 DUMMY_DB = "postgresql+asyncpg://t:t@localhost:5432/t"
 
 
@@ -64,6 +72,7 @@ def make_settings(database_url: str = DUMMY_DB, /, **overrides: Any) -> Settings
         "telegram_chat_id": "-1001",
         "telegram_admin_chat": "-2002",
         "telegram_topic_export": 77,
+        "admin_secret_key": ADMIN_SECRET,
     }
     values.update(overrides)
     return Settings(_env_file=None, **values)
@@ -193,6 +202,11 @@ def create_cleaner(url: str) -> Callable[[], Any]:
         engine = make_engine(url)
         sm: async_sessionmaker[Any] = make_sessionmaker(engine)
         async with sm() as session:
+            await session.execute(delete(AuditLog))
+            await session.execute(delete(ContentOverride))
+            await session.execute(delete(LoginAttempt))
+            await session.execute(delete(AdminSession))
+            await session.execute(delete(Admin))
             await session.execute(delete(LeadEvent))
             await session.execute(delete(Lead))
             await session.commit()

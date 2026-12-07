@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/blocks/page-hero";
 import { LeadCta } from "@/components/forms/lead-cta";
 import { Section } from "@/components/ui";
+import { SiteImage } from "@/components/ui/site-image";
 import { cx } from "@/lib/cx";
 import { pageMetadata } from "@/lib/seo";
 import { LOGO, PHOTO, TUBE_V2, type Img } from "@/lib/site";
@@ -50,7 +50,7 @@ export default async function BrandsPage({ params }: Props) {
               {b.images.length > 0 ? (
               <div className="brand-panel__pics">
                 {b.images.map((img, i) => (
-                  <Image
+                  <SiteImage
                     key={img.src}
                     src={img.src}
                     width={img.width}
@@ -62,7 +62,7 @@ export default async function BrandsPage({ params }: Props) {
               </div>
               ) : null}
               <div className={cx("min-w-0", b.images.length === 0 && "col-span-full")}>
-                {b.logo ? <Image src={LOGO.src} width={LOGO.width} height={LOGO.height} alt="" sizes="6rem" className="mb-2 h-10 w-auto" /> : null}
+                {b.logo ? <SiteImage src={LOGO.src} width={LOGO.width} height={LOGO.height} alt="" sizes="6rem" className="mb-2 h-10 w-auto" /> : null}
                 <p className="caption">{t(`${b.key}.alt`)}</p>
                 <h2 id={`brand-${b.key}`} className="mt-1 text-28">
                   {t(`${b.key}.name`)}

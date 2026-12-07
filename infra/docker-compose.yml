@@ -7,6 +7,9 @@ services:
     environment:
       # Inside the compose network the database host is the service name.
       DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:?set in .env}:${POSTGRES_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
+      MEDIA_DIR: /data/media
+    volumes:
+      - media_data:/data/media
     depends_on:
       db:
         condition: service_healthy
@@ -49,5 +52,6 @@ services:
 
 volumes:
   db_data:
+  media_data:
   caddy_data:
   caddy_config:
