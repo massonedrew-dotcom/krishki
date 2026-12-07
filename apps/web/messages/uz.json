@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "ELIT KONSERVA — SKO I‑82 va twist-off qopqoqlari, Qoʻqon",
-    "description": "Oʻzbekistondagi eng yirik qopqoq zavodi, 1996-yildan: SKO I‑82 qopqoqlari, twist-off 82, zichlovchi halqalar, tunuka lak va litografiyasi. 500 000 donadan."
+    "title": "ELIT KONSERVA — SKO I‑82 va twist-off qopqoqlari, Qoʻqon",
+    "description": "Oʻzbekistondagi eng yirik qopqoq zavodi, 1996-yildan: SKO I‑82 qopqoqlari, twist-off 82, zichlovchi halqalar, tunuka lak va litografiyasi. 500 000 donadan."
   },
   "common": {
     "brand": "ELIT KONSERVA",
@@ -87,7 +87,7 @@
       "lithography": "Lak va litografiya"
     },
     "products": {
-      "sko": "SKO I‑82 qopqoqlari",
+      "sko": "SKO I‑82 qopqoqlari",
       "twist": "Twist-off 82",
       "ring": "Zichlovchi halqa",
       "services": "Tunuka lak va litografiyasi",
@@ -101,17 +101,17 @@
   },
   "home": {
     "meta": {
-      "title": "Oʻzbekistondagi eng yirik SKO I‑82 va twist-off qopqoqlari zavodi",
-      "description": "ELIT KONSERVA, Oʻzbekistondagi eng yirik qopqoq zavodi: SKO I‑82 va twist-off 82 qopqoqlari, zichlovchi halqalar, tunuka litografiyasi. 1996-yildan, 500 000 dan 10 000 000 donagacha."
+      "title": "Oʻzbekistondagi eng yirik SKO I‑82 va twist-off qopqoqlari zavodi",
+      "description": "ELIT KONSERVA, Oʻzbekistondagi eng yirik qopqoq zavodi: SKO I‑82 va twist-off 82 qopqoqlari, zichlovchi halqalar, tunuka litografiyasi. 1996-yildan, 500 000 dan 10 000 000 donagacha."
     },
     "hero": {
       "titleLead": "Oʻzbekistondagi eng yirik metall qopqoqlar zavodi",
       "titleAccent": "1996-yildan",
-      "lead": "Eng zamonaviy ishlab chiqarish va eng yuqori sifat. SKO I‑82, Twist-Off 82 qopqoqlari va zichlovchi halqalar. Tunukaga lak berish va litografiya oʻzimizda, PPG laklari. Oʻzbekiston va MDH boʻylab yetkazib berish.",
+      "lead": "Eng zamonaviy ishlab chiqarish va eng yuqori sifat. SKO I‑82, Twist-Off 82 qopqoqlari va zichlovchi halqalar. Tunukaga lak berish va litografiya oʻzimizda, PPG laklari. Oʻzbekiston va MDH boʻylab yetkazib berish.",
       "order": "Buyurtma",
       "price": "Narxnoma soʻrash",
       "note": "Narx va shartlarni ariza qoldirilgandan soʻng aytamiz. Namunalarni yuboramiz.",
-      "slotAlt": "SKO I‑82 qopqogʻi, oltin rangli lak",
+      "slotAlt": "SKO I‑82 qopqogʻi, oltin rangli lak",
       "accordion": {
         "layers": { "lacquerOut": "Tashqi lak", "tin": "Tunuka", "lacquerIn": "Ichki lak", "ring": "Zichlovchi halqa" }
       },
@@ -145,10 +145,10 @@
       },
       "items": {
         "sko": {
-          "name": "SKO I‑82",
+          "name": "SKO I‑82",
           "sub": "«Mechta khozyayki», «Eliseyskie krishki»",
-          "alt": "SKO I‑82 qopqogʻi, oltin rangli",
-          "for": "SKO I‑82 boʻyinli bankalar",
+          "alt": "SKO I‑82 qopqogʻi, oltin rangli",
+          "for": "SKO I‑82 boʻyinli bankalar",
           "material": "EZhK tunuka, 0,17–0,20 mm, qattiqlik qirrasi",
           "outside": "oltin rangli lak",
           "inside": "oziq-ovqat emali va lak, kumushrang-kulrang",
@@ -171,7 +171,7 @@
           "name": "Zichlovchi halqa",
           "sub": "2014-yildan oʻz uchastkamiz",
           "alt": "Zichlovchi halqalar",
-          "for": "SKO I‑82 qopqoqlari, ichki qirra ostida",
+          "for": "SKO I‑82 qopqoqlari, ichki qirra ostida",
           "material": "oziq-ovqat kauchugi, GOST boʻyicha",
           "outside": "—",
           "inside": "—",
@@ -198,7 +198,7 @@
         },
         "stamp": {
           "t": "Shtamplash",
-          "d": "SKO I‑82 va Twist-Off 82 qopqoqlari."
+          "d": "SKO I‑82 va Twist-Off 82 qopqoqlari."
         },
         "seal": {
           "t": "Zichlash",
@@ -330,25 +330,25 @@
     },
     "meta": {
       "title": "Mahsulotlar: SKO, twist-off qopqoqlari, halqalar",
-      "description": "ELIT KONSERVA katalogi: oltin va litografiyali SKO I‑82 qopqoqlari, twist-off 82, zichlovchi halqalar. Oʻz brendingiz ostida 500 000 donadan."
+      "description": "ELIT KONSERVA katalogi: oltin va litografiyali SKO I‑82 qopqoqlari, twist-off 82, zichlovchi halqalar. Oʻz brendingiz ostida 500 000 donadan."
     },
     "hero": {
       "eyebrow": "Mahsulotlar",
-      "title": "SKO I‑82 va twist-off 82 bankalari uchun qopqoqlar",
+      "title": "SKO I‑82 va twist-off 82 bankalari uchun qopqoqlar",
       "lead": "Oltin rangdan to rangli litografiyagacha. Va sizning brendingiz — 500 000 donadan."
     },
     "filter": {
       "label": "Mahsulot turi",
       "all": "Hammasi",
-      "sko": "SKO I‑82",
+      "sko": "SKO I‑82",
       "twist": "Twist-off",
       "ring": "Halqa",
       "count": "Koʻrsatilgan: {count}"
     },
     "packLabel": "Oʻrama",
     "items": {
-      "skoGold": { "type": "sko", "tag": "SKO I‑82", "name": "SKO oltin rangli", "desc": "Tashqarisi oltin lak, ichi oziq-ovqat emali. Konservalash klassikasi.", "pack": "Blok 50 dona · guruh oʻrama 500 va 1 000 dona", "alt": "Oltin rangli SKO I‑82 qopqoqlari" },
-      "skoLitho": { "type": "sko", "tag": "SKO I‑82", "name": "SKO rangli", "desc": "Uy konservasi uchun sabzavot va mevali litografiya.", "pack": "Blok 50 dona · guruh oʻrama 500 va 1 000 dona", "alt": "Rangli litografiyali SKO qopqoqlari" },
+      "skoGold": { "type": "sko", "tag": "SKO I‑82", "name": "SKO oltin rangli", "desc": "Tashqarisi oltin lak, ichi oziq-ovqat emali. Konservalash klassikasi.", "pack": "Blok 50 dona · guruh oʻrama 500 va 1 000 dona", "alt": "Oltin rangli SKO I‑82 qopqoqlari" },
+      "skoLitho": { "type": "sko", "tag": "SKO I‑82", "name": "SKO rangli", "desc": "Uy konservasi uchun sabzavot va mevali litografiya.", "pack": "Blok 50 dona · guruh oʻrama 500 va 1 000 dona", "alt": "Rangli litografiyali SKO qopqoqlari" },
       "skoPrivate": { "type": "sko", "tag": "Oʻz brendingiz ostida", "name": "SKO oʻz brendingiz ostida", "desc": "Sizning dizayningiz va logotipingiz. Mustahkamlangan qoplama — soʻrov boʻyicha.", "pack": "500 000 donadan", "alt": "Buyurtmachi logotipli SKO qopqoqlari" },
       "twistMono": { "type": "twist", "tag": "Twist-off 82", "name": "Twist-off bir rangli", "desc": "Yorqin bir rangli litografiya: yashil va qizil.", "pack": "Blok 20 dona · qop 200 · gofrokarton quti 850", "alt": "Yashil va qoramtir qizil twist-off qopqoqlari dastasi" },
       "twistFull": { "type": "twist", "tag": "Twist-off 82", "name": "Twist-off rangli", "desc": "Pomidor va sabzavot assortisi. Markazda vakuum tugmasi.", "pack": "Blok 20 dona · qop 200 · gofrokarton quti 850", "alt": "Pomidor rasmli twist-off qopqoqlari" },
@@ -359,9 +359,9 @@
       "eyebrow": "Tanlov",
       "title": "SKO yoki twist-off?",
       "caption": "Ikki turdagi qopqoqlarni solishtirish",
-      "columns": { "param": "Koʻrsatkich", "sko": "SKO I‑82", "twist": "Twist-off 82" },
+      "columns": { "param": "Koʻrsatkich", "sko": "SKO I‑82", "twist": "Twist-off 82" },
       "rows": {
-        "jar": { "l": "Banka", "sko": "SKO I‑82 boʻyni", "twist": "Rezbali 82 boʻyin" },
+        "jar": { "l": "Banka", "sko": "SKO I‑82 boʻyni", "twist": "Rezbali 82 boʻyin" },
         "close": { "l": "Yopish", "sko": "Zakatka mashinasi", "twist": "Qoʻlda" },
         "seal": { "l": "Zichlash", "sko": "Oziq-ovqat kauchugidan halqa", "twist": "Sterilizatsiyaga chidamli plastizol" },
         "tube": { "l": "Blok", "sko": "50 dona", "twist": "20 dona" },
@@ -389,19 +389,19 @@
     },
     "sko": {
       "meta": {
-        "title": "SKO I‑82 qopqogʻi: oltin, rangli, oʻz brendingiz",
-        "description": "Shisha bankalar uchun SKO I‑82 qopqoqlari: EZhK tunuka 0,17–0,20 mm, oziq-ovqat kauchugidan halqa, qattiqlik qirrasi. 500 000 donadan, namunalar."
+        "title": "SKO I‑82 qopqogʻi: oltin, rangli, oʻz brendingiz",
+        "description": "Shisha bankalar uchun SKO I‑82 qopqoqlari: EZhK tunuka 0,17–0,20 mm, oziq-ovqat kauchugidan halqa, qattiqlik qirrasi. 500 000 donadan, namunalar."
       },
       "hero": {
-        "eyebrow": "SKO I‑82 qopqogʻi",
+        "eyebrow": "SKO I‑82 qopqogʻi",
         "title": "Tashqarisi oltin. Ichi oziq-ovqat emali.",
-        "lead": "SKO I‑82 boʻyinli shisha bankalar uchun. Ikki qavatli himoya qoplamasi, oziq-ovqat kauchugidan halqa va qoʻshimcha qattiqlik qirrasi.",
-        "alt": "Oltin rangli SKO I‑82 qopqogʻi",
+        "lead": "SKO I‑82 boʻyinli shisha bankalar uchun. Ikki qavatli himoya qoplamasi, oziq-ovqat kauchugidan halqa va qoʻshimcha qattiqlik qirrasi.",
+        "alt": "Oltin rangli SKO I‑82 qopqogʻi",
         "bannerAlt": "Sabzavotlar fonida SKO qopqoqlari"
       },
       "specs": {
-        "type": { "l": "Turi", "v": "SKO I‑82" },
-        "jar": { "l": "Bankalar uchun", "v": "Shisha, SKO I‑82 boʻyni" },
+        "type": { "l": "Turi", "v": "SKO I‑82" },
+        "jar": { "l": "Bankalar uchun", "v": "Shisha, SKO I‑82 boʻyni" },
         "metal": { "l": "Tunuka", "v": "Konserva EZhK" },
         "thickness": { "l": "Metall qalinligi", "v": "0,17–0,20 mm" },
         "outside": { "l": "Tashqarisi", "v": "Bir rangli oltin bosma + lak" },
@@ -494,7 +494,7 @@
     "ring": {
       "meta": {
         "title": "SKO qopqoqlari uchun oziq-ovqat rezinasidan halqa",
-        "description": "ELIT KONSERVA zichlovchi halqalari: SKO I‑82 qopqoqlari uchun GOST boʻyicha oziq-ovqat rezinasi. 2014-yildan, 30 kg oʻrama, bir oʻramadan buyurtma."
+        "description": "ELIT KONSERVA zichlovchi halqalari: SKO I‑82 qopqoqlari uchun GOST boʻyicha oziq-ovqat rezinasi. 2014-yildan, 30 kg oʻrama, bir oʻramadan buyurtma."
       },
       "hero": {
         "eyebrow": "Zichlovchi halqa",
@@ -504,7 +504,7 @@
         "bannerAlt": ""
       },
       "specs": {
-        "use": { "l": "Vazifasi", "v": "SKO I‑82 qopqogʻini zichlash" },
+        "use": { "l": "Vazifasi", "v": "SKO I‑82 qopqogʻini zichlash" },
         "material": { "l": "Material", "v": "Oziq-ovqat rezinasi" },
         "standard": { "l": "Standart", "v": "GOST" },
         "dims": { "l": "Oʻlchamlari", "v": "Soʻrov boʻyicha" },
@@ -550,7 +550,7 @@
       "slogan": "Vaqt sinovidan oʻtgan sifat",
       "text": "Asosiy brendimiz. Uy konservasi uchun SKO va twist-off qopqoqlari.",
       "specs": {
-        "types": { "l": "Turlari", "v": "SKO I‑82 · Twist-off 82" },
+        "types": { "l": "Turlari", "v": "SKO I‑82 · Twist-off 82" },
         "tube": { "l": "Blok", "v": "50 dona (SKO) · 20 dona (twist-off)" },
         "group": { "l": "Guruh oʻrama", "v": "500 va 1 000 dona (SKO) · 200 dona (twist-off)" }
       },
@@ -560,9 +560,9 @@
       "name": "Eliseyskie krishki",
       "alt": "50 talik blok",
       "slogan": "Konservalash qulayligi",
-      "text": "Blokda koʻk yorliqli SKO I‑82 qopqoqlari.",
+      "text": "Blokda koʻk yorliqli SKO I‑82 qopqoqlari.",
       "specs": {
-        "types": { "l": "Turi", "v": "SKO I‑82" },
+        "types": { "l": "Turi", "v": "SKO I‑82" },
         "tube": { "l": "Blok", "v": "50 dona, koʻk yorliq" },
         "group": { "l": "Guruh oʻrama", "v": "500 va 1 000 dona" }
       },
@@ -621,11 +621,11 @@
     "yopyop": {
       "name": "Yop-Yop",
       "alt": "50 talik blok",
-      "text": "Oʻzbek naqshli blokdagi SKO I‑82 qopqoqlari.",
+      "text": "Oʻzbek naqshli blokdagi SKO I‑82 qopqoqlari.",
       "specs": {
         "types": {
           "l": "Turi",
-          "v": "SKO I‑82"
+          "v": "SKO I‑82"
         },
         "tube": {
           "l": "Blok",
@@ -707,7 +707,7 @@
   "privateLabel": {
     "meta": {
       "title": "Oʻz brendingiz ostida qopqoqlar: SKO va twist-off 500 000 dona",
-      "description": "SKO I‑82 va twist-off 82 qopqoqlariga sizning dizayningizni bosamiz: Qoʻqon zavodimizda litografiya va lak. 500 000 donadan, namunalar."
+      "description": "SKO I‑82 va twist-off 82 qopqoqlariga sizning dizayningizni bosamiz: Qoʻqon zavodimizda litografiya va lak. 500 000 donadan, namunalar."
     },
     "hero": {
       "eyebrow": "Oʻz brendingiz ostida",
@@ -738,7 +738,7 @@
       "title": "Oldindan nimani bilish kerak",
       "columns": { "param": "Koʻrsatkich", "value": "Qiymat" },
       "rows": {
-        "types": { "l": "Qopqoq turlari", "v": "SKO I‑82 · Twist-off 82" },
+        "types": { "l": "Qopqoq turlari", "v": "SKO I‑82 · Twist-off 82" },
         "moq": { "l": "Minimal partiya", "v": "500 000 dona" },
         "max": { "l": "Maksimum", "v": "10 000 000 dona" },
         "coat": { "l": "Qoplama", "v": "Mustahkamlangan — soʻrov boʻyicha" },
@@ -814,7 +814,7 @@
       "eyebrow": "Foydali maslahat",
       "title": "SKO qopqogʻini qanday tanlash kerak",
       "lead": "Yaxshi qopqoqni birdan koʻrsatadigan beshta belgi. Partiya olishdan oldin ularni tekshiring.",
-      "alt": "Oltin rangli SKO I‑82 qopqoqlari"
+      "alt": "Oltin rangli SKO I‑82 qopqoqlari"
     },
     "tocLabel": "Mundarija",
     "items": {
@@ -868,7 +868,7 @@
   "distributors": {
     "meta": {
       "title": "Distribyutorlarga: SKO va twist-off qopqoqlari ulgurji",
-      "description": "Qoʻqondan SKO I‑82, twist-off 82 qopqoqlari va zichlovchi halqalarni ulgurji va eksport yetkazib berish. 500 000 dan 10 000 000 donagacha, namunalar bor."
+      "description": "Qoʻqondan SKO I‑82, twist-off 82 qopqoqlari va zichlovchi halqalarni ulgurji va eksport yetkazib berish. 500 000 dan 10 000 000 donagacha, namunalar bor."
     },
     "hero": {
       "eyebrow": "Distribyutorlarga",
@@ -883,8 +883,8 @@
       "title": "Nimalarni yetkazamiz",
       "items": {
         "sko": {
-          "t": "SKO I‑82 qopqoqlari",
-          "d": "SKO I‑82 boʻyinli shisha bankalar uchun. Oltin rangli, rangli va sizning brendingiz ostida."
+          "t": "SKO I‑82 qopqoqlari",
+          "d": "SKO I‑82 boʻyinli shisha bankalar uchun. Oltin rangli, rangli va sizning brendingiz ostida."
         },
         "twist": {
           "t": "Twist-off 82",
@@ -892,7 +892,7 @@
         },
         "ring": {
           "t": "Zichlovchi halqa",
-          "d": "SKO I‑82 qopqoqlari uchun oziq-ovqat kauchugidan zichlovchi halqa. 2014-yildan ishlab chiqaramiz."
+          "d": "SKO I‑82 qopqoqlari uchun oziq-ovqat kauchugidan zichlovchi halqa. 2014-yildan ishlab chiqaramiz."
         },
         "brands": {
           "t": "Brend liniyalari",
@@ -960,7 +960,7 @@
   "order": {
     "meta": {
       "title": "Qopqoqlarga buyurtma: narxnoma va namuna uchun ariza",
-      "description": "SKO I‑82, twist-off 82 qopqoqlari yoki zichlovchi halqalar uchun ariza qoldiring. Narx va shartlarni ariza qoldirilgandan soʻng aytamiz."
+      "description": "SKO I‑82, twist-off 82 qopqoqlari yoki zichlovchi halqalar uchun ariza qoldiring. Narx va shartlarni ariza qoldirilgandan soʻng aytamiz."
     },
     "hero": {
       "eyebrow": "Ariza",
@@ -1042,7 +1042,7 @@
       "display": "Hosilga ishonch bildirilgan qopqoqlar",
       "heading": "Ichi va tashqarisi ikki qavat lak",
       "body": "Oziq-ovqat kauchugidan halqa, qattiqlik qirrasi, EZhK tunuka 0,17–0,20 mm. 1 000 dan 10 000 000 donagacha partiyalar.",
-      "caption": "SKO I‑82 · Twist-off 82 · Qoʻqon",
+      "caption": "SKO I‑82 · Twist-off 82 · Qoʻqon",
       "uzbek": "Oʻzbekiston, gʻalla, Qoʻqon"
     },
     "controls": {
@@ -1059,7 +1059,7 @@
     },
     "table": {
       "title": "Xususiyatlar jadvali",
-      "caption": "SKO I‑82",
+      "caption": "SKO I‑82",
       "columns": { "param": "Koʻrsatkich", "value": "Qiymat" },
       "rows": {
         "metal": { "l": "Tunuka", "v": "EZhK" },

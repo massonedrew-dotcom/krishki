@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "ELIT KONSERVA — SKO I‑82 and twist-off lids, Kokand",
-    "description": "Uzbekistan's largest lid factory, since 1996: SKO I‑82 lids, twist-off 82, sealing rings, tinplate lacquering and lithography. Batches from 500,000 pcs."
+    "title": "ELIT KONSERVA — SKO I‑82 and twist-off lids, Kokand",
+    "description": "Uzbekistan's largest lid factory, since 1996: SKO I‑82 lids, twist-off 82, sealing rings, tinplate lacquering and lithography. Batches from 500,000 pcs."
   },
   "common": {
     "brand": "ELIT KONSERVA",
@@ -87,7 +87,7 @@
       "lithography": "Lacquering and lithography"
     },
     "products": {
-      "sko": "SKO I‑82 lids",
+      "sko": "SKO I‑82 lids",
       "twist": "Twist-off 82",
       "ring": "Sealing ring",
       "services": "Tinplate lacquering and lithography",
@@ -101,17 +101,17 @@
   },
   "home": {
     "meta": {
-      "title": "Uzbekistan's largest SKO I‑82 and twist-off lid factory",
-      "description": "ELIT KONSERVA, Uzbekistan's largest lid factory: SKO I‑82 and twist-off 82 lids, sealing rings, tinplate lithography. Since 1996, batches from 500,000 to 10,000,000 pcs."
+      "title": "Uzbekistan's largest SKO I‑82 and twist-off lid factory",
+      "description": "ELIT KONSERVA, Uzbekistan's largest lid factory: SKO I‑82 and twist-off 82 lids, sealing rings, tinplate lithography. Since 1996, batches from 500,000 to 10,000,000 pcs."
     },
     "hero": {
       "titleLead": "Uzbekistan's largest metal lid factory",
       "titleAccent": "since 1996",
-      "lead": "The most modern production and the highest quality. SKO I‑82 lids, Twist-Off 82 lids and sealing rings. Our own tinplate lacquering and lithography, PPG lacquers. Delivery across Uzbekistan and the CIS.",
+      "lead": "The most modern production and the highest quality. SKO I‑82 lids, Twist-Off 82 lids and sealing rings. Our own tinplate lacquering and lithography, PPG lacquers. Delivery across Uzbekistan and the CIS.",
       "order": "Order",
       "price": "Request a price list",
       "note": "We give prices and terms after your request. We send samples.",
-      "slotAlt": "SKO I‑82 lid, gold lacquer",
+      "slotAlt": "SKO I‑82 lid, gold lacquer",
       "accordion": {
         "layers": { "lacquerOut": "Outer lacquer", "tin": "Tinplate", "lacquerIn": "Inner lacquer", "ring": "Sealing ring" }
       },
@@ -145,10 +145,10 @@
       },
       "items": {
         "sko": {
-          "name": "SKO I‑82",
+          "name": "SKO I‑82",
           "sub": "Mechta khozyayki, Eliseyskie krishki",
-          "alt": "SKO I‑82 lid, gold",
-          "for": "jars with the SKO I‑82 neck finish",
+          "alt": "SKO I‑82 lid, gold",
+          "for": "jars with the SKO I‑82 neck finish",
           "material": "EZhK tinplate, 0.17–0.20 mm, stiffening rib",
           "outside": "gold lacquer",
           "inside": "food enamel and lacquer, silver-grey",
@@ -171,7 +171,7 @@
           "name": "Sealing ring",
           "sub": "own workshop since 2014",
           "alt": "Rubber sealing rings",
-          "for": "SKO I‑82 lids, under the inner rim",
+          "for": "SKO I‑82 lids, under the inner rim",
           "material": "food-grade rubber, made to GOST",
           "outside": "—",
           "inside": "—",
@@ -198,7 +198,7 @@
         },
         "stamp": {
           "t": "Stamping",
-          "d": "SKO I‑82 and Twist-Off 82 lids."
+          "d": "SKO I‑82 and Twist-Off 82 lids."
         },
         "seal": {
           "t": "Sealing",
@@ -330,25 +330,25 @@
     },
     "meta": {
       "title": "Products: SKO lids, twist-off, sealing rings",
-      "description": "ELIT KONSERVA catalogue: gold and lithographed SKO I‑82 lids, twist-off 82, sealing rings. Private label from 500,000 pcs."
+      "description": "ELIT KONSERVA catalogue: gold and lithographed SKO I‑82 lids, twist-off 82, sealing rings. Private label from 500,000 pcs."
     },
     "hero": {
       "eyebrow": "Products",
-      "title": "Lids for SKO I‑82 and twist-off 82 jars",
+      "title": "Lids for SKO I‑82 and twist-off 82 jars",
       "lead": "From gold to full colour. And your brand — from 500,000 pcs."
     },
     "filter": {
       "label": "Product type",
       "all": "All",
-      "sko": "SKO I‑82",
+      "sko": "SKO I‑82",
       "twist": "Twist-off",
       "ring": "Ring",
       "count": "Showing: {count}"
     },
     "packLabel": "Packaging",
     "items": {
-      "skoGold": { "type": "sko", "tag": "SKO I‑82", "name": "SKO gold", "desc": "Gold lacquer outside, food enamel inside. The canning classic.", "pack": "Block 50 · group packs of 500 and 1,000", "alt": "Gold SKO I‑82 lids" },
-      "skoLitho": { "type": "sko", "tag": "SKO I‑82", "name": "SKO full colour", "desc": "Lithography with vegetables and fruit for home canning.", "pack": "Block 50 · group packs of 500 and 1,000", "alt": "SKO lids with colour lithography" },
+      "skoGold": { "type": "sko", "tag": "SKO I‑82", "name": "SKO gold", "desc": "Gold lacquer outside, food enamel inside. The canning classic.", "pack": "Block 50 · group packs of 500 and 1,000", "alt": "Gold SKO I‑82 lids" },
+      "skoLitho": { "type": "sko", "tag": "SKO I‑82", "name": "SKO full colour", "desc": "Lithography with vegetables and fruit for home canning.", "pack": "Block 50 · group packs of 500 and 1,000", "alt": "SKO lids with colour lithography" },
       "skoPrivate": { "type": "sko", "tag": "Private label", "name": "SKO private label", "desc": "Your design and logo. Reinforced coating on request.", "pack": "From 500,000 pcs", "alt": "SKO lids with customer logos" },
       "twistMono": { "type": "twist", "tag": "Twist-off 82", "name": "Twist-off single colour", "desc": "Bright single-colour lithography: green and red.", "pack": "Block 20 · bag 200 · corrugated box 850", "alt": "A stack of green and maroon twist-off lids" },
       "twistFull": { "type": "twist", "tag": "Twist-off 82", "name": "Twist-off full colour", "desc": "Tomatoes and mixed vegetables. Vacuum button in the centre.", "pack": "Block 20 · bag 200 · corrugated box 850", "alt": "Twist-off lids with a tomato design" },
@@ -359,9 +359,9 @@
       "eyebrow": "Choosing",
       "title": "SKO or twist-off?",
       "caption": "Comparison of the two lid types",
-      "columns": { "param": "Parameter", "sko": "SKO I‑82", "twist": "Twist-off 82" },
+      "columns": { "param": "Parameter", "sko": "SKO I‑82", "twist": "Twist-off 82" },
       "rows": {
-        "jar": { "l": "Jar", "sko": "SKO I‑82 finish", "twist": "82 neck with thread" },
+        "jar": { "l": "Jar", "sko": "SKO I‑82 finish", "twist": "82 neck with thread" },
         "close": { "l": "Closing", "sko": "Seamer", "twist": "By hand" },
         "seal": { "l": "Seal", "sko": "Food-grade rubber ring", "twist": "Plastisol for sterilisation" },
         "tube": { "l": "Block", "sko": "50 pcs", "twist": "20 pcs" },
@@ -389,19 +389,19 @@
     },
     "sko": {
       "meta": {
-        "title": "SKO I‑82 lid: gold, colour, private label",
-        "description": "SKO I‑82 lids for glass jars: EZhK tinplate 0.17–0.20 mm, food-grade rubber ring, stiffening rib. From 500,000 pcs, samples available."
+        "title": "SKO I‑82 lid: gold, colour, private label",
+        "description": "SKO I‑82 lids for glass jars: EZhK tinplate 0.17–0.20 mm, food-grade rubber ring, stiffening rib. From 500,000 pcs, samples available."
       },
       "hero": {
-        "eyebrow": "SKO I‑82 lid",
+        "eyebrow": "SKO I‑82 lid",
         "title": "Gold outside. Food enamel inside.",
-        "lead": "For glass jars with the SKO I‑82 finish. Double protective coating, a food-grade rubber ring and an extra stiffening rib.",
-        "alt": "Gold SKO I‑82 lid",
+        "lead": "For glass jars with the SKO I‑82 finish. Double protective coating, a food-grade rubber ring and an extra stiffening rib.",
+        "alt": "Gold SKO I‑82 lid",
         "bannerAlt": "SKO lids among vegetables"
       },
       "specs": {
-        "type": { "l": "Type", "v": "SKO I‑82" },
-        "jar": { "l": "For jars", "v": "Glass, SKO I‑82 finish" },
+        "type": { "l": "Type", "v": "SKO I‑82" },
+        "jar": { "l": "For jars", "v": "Glass, SKO I‑82 finish" },
         "metal": { "l": "Tinplate", "v": "Canning EZhK" },
         "thickness": { "l": "Metal thickness", "v": "0.17–0.20 mm" },
         "outside": { "l": "Outside", "v": "Single-colour gold print + lacquer" },
@@ -494,7 +494,7 @@
     "ring": {
       "meta": {
         "title": "Sealing ring for SKO lids, food-grade rubber",
-        "description": "ELIT KONSERVA sealing rings: food-grade rubber made to GOST for SKO I‑82 lids. Produced since 2014, 30 kg packs, order from one pack."
+        "description": "ELIT KONSERVA sealing rings: food-grade rubber made to GOST for SKO I‑82 lids. Produced since 2014, 30 kg packs, order from one pack."
       },
       "hero": {
         "eyebrow": "Sealing ring",
@@ -504,7 +504,7 @@
         "bannerAlt": ""
       },
       "specs": {
-        "use": { "l": "Purpose", "v": "Seal for the SKO I‑82 lid" },
+        "use": { "l": "Purpose", "v": "Seal for the SKO I‑82 lid" },
         "material": { "l": "Material", "v": "Food-grade rubber" },
         "standard": { "l": "Standard", "v": "GOST" },
         "dims": { "l": "Dimensions", "v": "On request" },
@@ -550,7 +550,7 @@
       "slogan": "Quality proven by time",
       "text": "Our main brand. SKO and twist-off lids for home canning.",
       "specs": {
-        "types": { "l": "Types", "v": "SKO I‑82 · Twist-off 82" },
+        "types": { "l": "Types", "v": "SKO I‑82 · Twist-off 82" },
         "tube": { "l": "Block", "v": "50 pcs (SKO) · 20 pcs (twist-off)" },
         "group": { "l": "Group pack", "v": "500 and 1,000 pcs (SKO) · 200 pcs (twist-off)" }
       },
@@ -560,9 +560,9 @@
       "name": "Eliseyskie krishki",
       "alt": "Block of 50",
       "slogan": "Canning made easy",
-      "text": "SKO I‑82 lids with a blue label on the block.",
+      "text": "SKO I‑82 lids with a blue label on the block.",
       "specs": {
-        "types": { "l": "Type", "v": "SKO I‑82" },
+        "types": { "l": "Type", "v": "SKO I‑82" },
         "tube": { "l": "Block", "v": "50 pcs, blue label" },
         "group": { "l": "Group pack", "v": "500 and 1,000 pcs" }
       },
@@ -621,11 +621,11 @@
     "yopyop": {
       "name": "Yop-Yop",
       "alt": "Block of 50",
-      "text": "SKO I‑82 lids in a block with an Uzbek ornament.",
+      "text": "SKO I‑82 lids in a block with an Uzbek ornament.",
       "specs": {
         "types": {
           "l": "Type",
-          "v": "SKO I‑82"
+          "v": "SKO I‑82"
         },
         "tube": {
           "l": "Block",
@@ -707,7 +707,7 @@
   "privateLabel": {
     "meta": {
       "title": "Private label lids: SKO and twist-off from 500,000 pcs",
-      "description": "We print your design on SKO I‑82 and twist-off 82 lids: lithography and lacquer at our Kokand factory. From 500,000 pcs, samples available."
+      "description": "We print your design on SKO I‑82 and twist-off 82 lids: lithography and lacquer at our Kokand factory. From 500,000 pcs, samples available."
     },
     "hero": {
       "eyebrow": "Private label",
@@ -738,7 +738,7 @@
       "title": "What to know in advance",
       "columns": { "param": "Parameter", "value": "Value" },
       "rows": {
-        "types": { "l": "Lid types", "v": "SKO I‑82 · Twist-off 82" },
+        "types": { "l": "Lid types", "v": "SKO I‑82 · Twist-off 82" },
         "moq": { "l": "Minimum batch", "v": "500,000 pcs" },
         "max": { "l": "Maximum", "v": "10,000,000 pcs" },
         "coat": { "l": "Coating", "v": "Reinforced — on request" },
@@ -814,7 +814,7 @@
       "eyebrow": "Good to know",
       "title": "How to choose an SKO lid",
       "lead": "Five signs that show a good lid at a glance. Check them before you take a batch.",
-      "alt": "Gold SKO I‑82 lids"
+      "alt": "Gold SKO I‑82 lids"
     },
     "tocLabel": "Contents",
     "items": {
@@ -868,7 +868,7 @@
   "distributors": {
     "meta": {
       "title": "For distributors: SKO and twist-off lids wholesale",
-      "description": "Wholesale and export supply of SKO I‑82 lids, twist-off 82 lids and sealing rings from Kokand. Batches from 500,000 to 10,000,000 pcs, samples sent."
+      "description": "Wholesale and export supply of SKO I‑82 lids, twist-off 82 lids and sealing rings from Kokand. Batches from 500,000 to 10,000,000 pcs, samples sent."
     },
     "hero": {
       "eyebrow": "For distributors",
@@ -883,8 +883,8 @@
       "title": "What we supply",
       "items": {
         "sko": {
-          "t": "SKO I‑82 lids",
-          "d": "For glass jars with the SKO I‑82 neck finish. Gold, full-colour and private label."
+          "t": "SKO I‑82 lids",
+          "d": "For glass jars with the SKO I‑82 neck finish. Gold, full-colour and private label."
         },
         "twist": {
           "t": "Twist-off 82",
@@ -892,7 +892,7 @@
         },
         "ring": {
           "t": "Sealing ring",
-          "d": "Food-grade rubber sealing ring for SKO I‑82 lids. Made since 2014."
+          "d": "Food-grade rubber sealing ring for SKO I‑82 lids. Made since 2014."
         },
         "brands": {
           "t": "Brand lines",
@@ -960,7 +960,7 @@
   "order": {
     "meta": {
       "title": "Order lids: request a price list and samples",
-      "description": "Leave a request for SKO I‑82 lids, twist-off 82 lids or sealing rings. We give prices and terms after your request."
+      "description": "Leave a request for SKO I‑82 lids, twist-off 82 lids or sealing rings. We give prices and terms after your request."
     },
     "hero": {
       "eyebrow": "Request",
@@ -1042,7 +1042,7 @@
       "display": "Lids the harvest can trust",
       "heading": "Double lacquer inside and out",
       "body": "Food-grade rubber ring, stiffening rib, EZhK tinplate 0.17–0.20 mm. Batches from 1,000 to 10,000,000 pcs.",
-      "caption": "SKO I‑82 · Twist-off 82 · Kokand",
+      "caption": "SKO I‑82 · Twist-off 82 · Kokand",
       "uzbek": "Oʻzbekiston, gʻalla, Qoʻqon"
     },
     "controls": {
@@ -1059,7 +1059,7 @@
     },
     "table": {
       "title": "Datasheet table",
-      "caption": "SKO I‑82",
+      "caption": "SKO I‑82",
       "columns": { "param": "Parameter", "value": "Value" },
       "rows": {
         "metal": { "l": "Tinplate", "v": "EZhK" },
