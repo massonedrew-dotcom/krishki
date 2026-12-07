@@ -61,7 +61,7 @@
   color: var(--stage-text);
   letter-spacing: -0.01em;
 }
-@media (min-width: 64rem) {
+@media (min-width: 80rem) {
   .h-stage__grid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 2fr);
     min-height: calc(100svh - var(--hero-pin-top, var(--header-h)));
@@ -83,7 +83,7 @@
     top: var(--hero-pin-top, var(--header-h));
   }
 }
-@media (max-width: 63.99rem) {
+@media (max-width: 79.99rem) {
   .h-stage__text {
     display: contents;
   }
@@ -134,7 +134,7 @@
   aspect-ratio: 5 / 4;
   width: min(100%, 28rem, 46svh);
 }
-@media (max-width: 63.99rem) {
+@media (max-width: 79.99rem) {
   .h-steps .stage-lid {
     width: min(100%, 28rem, 40svh);
   }
@@ -469,6 +469,14 @@
   }
   .h-ds__act {
     padding: var(--space-4);
+  }
+}
+/* phones: the passport card is ~310 px wide, so the label sits above its value instead of beside it */
+@media (max-width: 29.99rem) {
+  .h-ds__v {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+    padding-block: var(--space-2);
   }
 }
 
