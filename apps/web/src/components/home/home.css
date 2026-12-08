@@ -109,6 +109,13 @@
   .h-facts {
     order: 6;
   }
+  /*
+   * Until the scroll timeline is live (first paint, and always with reduced motion) the pin is a plain block, and the
+   * layer captions, which sit above the lid, overlapped the note over the CTAs. Room for them above the slot.
+   */
+  html:not([data-hero-scroll="on"]) .h-steps__pin {
+    padding-top: 3.5rem;
+  }
   /* live: the step block gets the scroll room and its pin sticks under the header */
   html[data-hero-scroll="on"] .h-steps {
     height: 360svh;
