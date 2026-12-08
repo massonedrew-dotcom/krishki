@@ -97,7 +97,8 @@
     "consentLink": "maxfiylik siyosati",
     "submit": "Arizani yuborish",
     "note": "500 000 donadan. Namunalarni yuboramiz.",
-    "pending": "Arizalarni yuborish tez orada ishga tushadi. Hozircha qoʻngʻiroq qiling yoki Telegramga yozing — darhol javob beramiz."
+    "pending": "Arizalarni yuborish tez orada ishga tushadi. Hozircha qoʻngʻiroq qiling yoki Telegramga yozing — darhol javob beramiz.",
+    "samplesMessage": "Qopqoq namunalarini yuborishingizni soʻrayman."
   },
   "home": {
     "meta": {
@@ -105,11 +106,12 @@
       "description": "ELIT KONSERVA, Oʻzbekistondagi eng yirik qopqoq zavodi: SKO I‑82 va twist-off 82 qopqoqlari, zichlovchi halqalar, tunuka litografiyasi. 1996-yildan, 500 000 dan 10 000 000 donagacha."
     },
     "hero": {
-      "titleLead": "Oʻzbekistondagi eng yirik metall qopqoqlar zavodi",
+      "titleLead": "Metall qopqoqlarni ishlab chiqarish va ulgurji yetkazib berish",
       "titleAccent": "1996-yildan",
-      "lead": "Eng zamonaviy ishlab chiqarish va eng yuqori sifat. SKO I‑82, Twist-Off 82 qopqoqlari va zichlovchi halqalar. Tunukaga lak berish va litografiya oʻzimizda, PPG laklari. Oʻzbekiston va MDH boʻylab yetkazib berish.",
+      "lead": "Oʻzbekistondagi eng yirik qopqoq zavodi. Oziq-ovqat korxonalari va distribyutorlar uchun SKO I‑82, Twist-Off 82 qopqoqlari va zichlovchi halqalar. Tunukaga lak berish va litografiya oʻzimizda, PPG laklari. Oʻzbekiston va MDH boʻylab yetkazib berish.",
       "order": "Buyurtma",
       "price": "Narxnoma soʻrash",
+      "samples": "Namuna soʻrash",
       "note": "Narx va shartlarni ariza qoldirilgandan soʻng aytamiz. Namunalarni yuboramiz.",
       "slotAlt": "SKO I‑82 qopqogʻi, oltin rangli lak",
       "accordion": {

@@ -57,6 +57,7 @@ const TUBES = [
 ] as const;
 
 const WHOLESALE = `${ORDER_HREF}?direction=wholesale`;
+const SAMPLES = `${ORDER_HREF}?direction=wholesale&samples=1`;
 
 /**
  * Home, plan v4 section 3, light brand palette (client, 29 Oct). The first screen is a light sky stage with the real lid photos.
@@ -85,11 +86,12 @@ export default async function HomePage({ params }: Props) {
             </h1>
             <p className="h-stage__lead">{t("hero.lead")}</p>
             <div className="h-stage__cta mt-8 flex flex-wrap gap-3">
-              <ButtonLink href={ORDER_HREF} variant="order" size="lg">
-                {t("hero.order")}
-              </ButtonLink>
-              <ButtonLink href={WHOLESALE} variant="secondary" size="lg">
+              {/* marketing review, 8 Dec: the price request leads, samples second; «Заказать» stays in the header */}
+              <ButtonLink href={WHOLESALE} variant="order" size="lg">
                 {t("hero.price")}
+              </ButtonLink>
+              <ButtonLink href={SAMPLES} variant="secondary" size="lg">
+                {t("hero.samples")}
               </ButtonLink>
             </div>
             <p className="h-stage__note max-w-none">{t("hero.note")}</p>

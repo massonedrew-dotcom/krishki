@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { Footer, Header } from "@/components/ui";
+import { Analytics } from "@/components/analytics";
 import { MotionRoot } from "@/components/motion/motion-root";
 import { PhotoProvider } from "@/components/ui/site-image";
 import { routing } from "@/i18n/routing";
@@ -67,6 +68,7 @@ export default async function LocaleLayout({ children, params }: Props) {
             <Footer />
           </PhotoProvider>
           {isPreview ? <PreviewBridge keys={previewKeys} /> : <MotionRoot />}
+          {isPreview ? null : <Analytics />}
         </NextIntlClientProvider>
       </body>
     </html>

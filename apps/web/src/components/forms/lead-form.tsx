@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
+import { track } from "@/lib/analytics";
 import { Checkbox, Field, Input, Select, Textarea } from "@/components/ui/field";
 
 const DIRECTIONS = ["wholesale", "export", "privateLabel", "retail", "lithography"] as const;
@@ -23,6 +24,7 @@ export function LeadForm({ defaultDirection, defaultProduct }: LeadFormProps) {
   const [status, setStatus] = useState<"idle" | "pending">("idle");
   const [direction, setDirection] = useState<string>(defaultDirection ?? "");
   const [product, setProduct] = useState<string>(defaultProduct ?? "");
+  const [message, setMessage] = useState("");
 
   // Preset from the link that brought the visitor here: /contacts?direction=wholesale&product=sko#lead-form
   useEffect(() => {
@@ -31,10 +33,13 @@ export function LeadForm({ defaultDirection, defaultProduct }: LeadFormProps) {
     const p = q.get("product");
     if (d && (DIRECTIONS as readonly string[]).includes(d)) setDirection(d);
     if (p && (PRODUCTS as readonly string[]).includes(p)) setProduct(p);
-  }, []);
+    // the hero «Запросить образцы» button: /order?direction=wholesale&samples=1
+    if (q.get("samples") === "1") setMessage(t("samplesMessage"));
+  }, [t]);
 
   function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    track({ event: "lead_form_submit", direction, product });
     setStatus("pending");
   }
 
@@ -80,7 +85,7 @@ export function LeadForm({ defaultDirection, defaultProduct }: LeadFormProps) {
       </Field>
       <div className="md:col-span-2 xl:col-span-3">
         <Field label={t("message")} hint={t("messageHint")}>
-          {(c) => <Textarea {...c} name="message" rows={2} />}
+          {(c) => <Textarea {...c} name="message" rows={2} value={message} onChange={(e) => setMessage(e.target.value)} />}
         </Field>
       </div>
       <div className="md:col-span-2 xl:col-span-3">
