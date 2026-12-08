@@ -46,8 +46,14 @@ jobs:
             cp -r prototypes/light-home/. apps/web/out/prototype-light/
             rm -rf apps/web/out/prototype-light/tools
           fi
-          # The root is a review hub for the client (links to the site, prototypes and the change list).
-          cp prototypes/review/index.html apps/web/out/index.html
+          # The root opens the site itself (the client opened the bare link and got the old review hub, 8 Dec).
+          # Uzbek browsers get /uz/, everyone else /ru/; the review hub stays at /review/.
+          mkdir -p apps/web/out/review
+          cp prototypes/review/index.html apps/web/out/review/index.html
+          printf '%s\n' '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex">' \
+            '<meta http-equiv="refresh" content="0; url=ru/"><title>ELIT KONSERVA</title>' \
+            '<script>location.replace(/^uz/i.test(navigator.language||"")?"uz/":"ru/")</script>' \
+            '</head><body><a href="ru/">ELIT KONSERVA</a></body></html>' > apps/web/out/index.html
           touch apps/web/out/.nojekyll
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
