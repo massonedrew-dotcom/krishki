@@ -741,7 +741,7 @@
       "columns": { "param": "Parameter", "value": "Value" },
       "rows": {
         "types": { "l": "Lid types", "v": "SKO I‑82 · Twist-off 82" },
-        "moq": { "l": "Minimum batch", "v": "500,000 pcs" },
+        "moq": { "l": "Minimum batch", "v": "1,000,000 pcs" },
         "max": { "l": "Maximum", "v": "10,000,000 pcs" },
         "coat": { "l": "Coating", "v": "Reinforced — on request" },
         "price": { "l": "Price", "v": "Depends on order volume" },
@@ -941,7 +941,7 @@
     },
     "samples": {
       "title": "Samples",
-      "text": "We send samples. Say in your request which lids you need and we will contact you.",
+      "text": "Samples for wholesale clients by prior agreement. Say in your request which lids you need and we will contact you.",
       "cta": "Request samples"
     },
     "geo": {
@@ -1072,6 +1072,45 @@
     "motion": {
       "title": "Motion",
       "text": "Headings slide in word by word, blocks rise on scroll, a progress line runs under the header. GSAP and Lenis load after the first screen is painted. With reduced motion everything is static."
+    }
+  },
+  "terms": {
+    "title": "Terms of cooperation",
+    "lead": "How an order works, in short. We give prices after your request.",
+    "summary": "Lead time up to 30 days · pickup in Kokand · 100% prepayment · with your logo from 1,000,000 pcs",
+    "more": "More about the terms",
+    "groups": {
+      "make": {
+        "t": "Production",
+        "items": [
+          "We make the lids at our own plant in Kokand.",
+          "Orders are accepted on request, once the lot size is agreed.",
+          "Lids with the client's logo: from 1,000,000 pcs.",
+          "Lead time: up to 30 calendar days when the tinplate is in stock. Otherwise we agree the term individually."
+        ]
+      },
+      "delivery": {
+        "t": "Delivery",
+        "items": [
+          "Pickup from the plant warehouse in Kokand.",
+          "Delivery by a transport company is discussed individually.",
+          "We work with wholesale clients across Uzbekistan and with partners abroad."
+        ]
+      },
+      "payment": {
+        "t": "Payment",
+        "items": [
+          "100% prepayment.",
+          "Bank transfer to the company account.",
+          "Shipment after full payment is received."
+        ]
+      },
+      "samples": {
+        "t": "Samples",
+        "items": [
+          "Samples for wholesale clients by prior agreement."
+        ]
+      }
     }
   }
 }

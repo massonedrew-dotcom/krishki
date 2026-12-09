@@ -741,7 +741,7 @@
       "columns": { "param": "Koʻrsatkich", "value": "Qiymat" },
       "rows": {
         "types": { "l": "Qopqoq turlari", "v": "SKO I‑82 · Twist-off 82" },
-        "moq": { "l": "Minimal partiya", "v": "500 000 dona" },
+        "moq": { "l": "Minimal partiya", "v": "1 000 000 dona" },
         "max": { "l": "Maksimum", "v": "10 000 000 dona" },
         "coat": { "l": "Qoplama", "v": "Mustahkamlangan — soʻrov boʻyicha" },
         "price": { "l": "Narx", "v": "Buyurtma hajmiga bogʻliq" },
@@ -941,7 +941,7 @@
     },
     "samples": {
       "title": "Namunalar",
-      "text": "Namunalarni yuboramiz. Arizada qaysi qopqoqlar kerakligini yozing, biz siz bilan bogʻlanamiz.",
+      "text": "Ulgurji mijozlar uchun namunalar — oldindan kelishuv asosida. Arizada qaysi qopqoqlar kerakligini yozing, biz siz bilan bogʻlanamiz.",
       "cta": "Namuna soʻrash"
     },
     "geo": {
@@ -1072,6 +1072,45 @@
     "motion": {
       "title": "Harakat",
       "text": "Sarlavhalar soʻzma-soʻz chiqadi, bloklar aylantirganda koʻtariladi, sarlavha ostida progress chizigʻi yuradi. GSAP va Lenis birinchi ekran chizilgandan keyin yuklanadi. «Harakatni kamaytirish» yoqilganda hammasi statik."
+    }
+  },
+  "terms": {
+    "title": "Hamkorlik shartlari",
+    "lead": "Buyurtma qanday amalga oshishi haqida qisqacha. Narxlarni ariza qoldirilgandan soʻng aytamiz.",
+    "summary": "Muddat 30 kungacha · Qoʻqondan olib ketish · 100% oldindan toʻlov · logotip bilan 1 000 000 donadan",
+    "more": "Shartlar haqida batafsil",
+    "groups": {
+      "make": {
+        "t": "Ishlab chiqarish",
+        "items": [
+          "Qopqoqlarni Qoʻqondagi oʻz zavodimizda ishlab chiqaramiz.",
+          "Buyurtma ariza asosida, partiya hajmi kelishilgandan soʻng qabul qilinadi.",
+          "Mijoz logotipi tushirilgan qopqoqlar — 1 000 000 donadan.",
+          "Tayyorlash muddati — omborda kerakli tunuka boʻlsa, 30 kalendar kungacha. Aks holda muddat alohida kelishiladi."
+        ]
+      },
+      "delivery": {
+        "t": "Yetkazib berish",
+        "items": [
+          "Qoʻqondagi zavod omboridan olib ketish.",
+          "Transport kompaniyasi orqali yetkazib berish alohida kelishiladi.",
+          "Butun Oʻzbekiston boʻylab ulgurji mijozlar va xorijiy hamkorlar bilan ishlaymiz."
+        ]
+      },
+      "payment": {
+        "t": "Toʻlov",
+        "items": [
+          "100% oldindan toʻlov.",
+          "Korxonaning hisob raqamiga naqd pulsiz oʻtkazma.",
+          "Mahsulot toʻliq toʻlov kelib tushgandan soʻng joʻnatiladi."
+        ]
+      },
+      "samples": {
+        "t": "Namunalar",
+        "items": [
+          "Ulgurji mijozlar uchun namunalar — oldindan kelishuv asosida."
+        ]
+      }
     }
   }
 }

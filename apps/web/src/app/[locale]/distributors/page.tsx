@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageHero } from "@/components/blocks/page-hero";
 import { LeadForm } from "@/components/forms/lead-form";
 import { SectionHead } from "@/components/blocks/section-head";
+import { SupplyTerms } from "@/components/blocks/supply-terms";
 import { Link } from "@/i18n/navigation";
 import { ButtonLink, Container, Marquee, Section } from "@/components/ui";
 import { SiteImage } from "@/components/ui/site-image";
@@ -29,9 +30,9 @@ const PACK_ROWS = ["mechta", "elisey", "moya", "twist", "ring"] as const;
 const FORM = "#lead-form";
 
 /**
- * Distributors and export buyers. No commercial terms on this page (client, 2026-10-26): prices, discounts,
- * minimum per design and delivery terms are given after the request. TODO(client): lot size per region,
- * paid or free samples, tube and box dimensions in mm.
+ * Distributors and export buyers. Prices and discounts are given after the request; the terms of cooperation
+ * (factory document, 9 Dec 2026) are shown by SupplyTerms. TODO(client): lot size per region, tube and box
+ * dimensions in mm.
  */
 export default async function DistributorsPage({ params }: Props) {
   const { locale } = await params;
@@ -152,6 +153,8 @@ export default async function DistributorsPage({ params }: Props) {
           </article>
         </div>
       </Section>
+
+      <SupplyTerms />
 
       {/* TODO(client): permission to show partner logos (brief #7). */}
       <section className="surface-mist py-[var(--section-y)]" aria-labelledby="partners-title">
