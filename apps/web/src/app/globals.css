@@ -394,3 +394,12 @@
     cursor: text;
   }
 }
+
+/* supply terms plate (components/blocks/supply-terms.tsx): no default disclosure marker, Safari included */
+.terms__summary::-webkit-details-marker {
+  display: none;
+}
+.terms__summary:focus-visible {
+  outline: 2px solid var(--ink-950);
+  outline-offset: 4px;
+}

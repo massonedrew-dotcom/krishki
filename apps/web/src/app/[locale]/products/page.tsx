@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SupplyTerms } from "@/components/blocks/supply-terms";
 import { PageHero } from "@/components/blocks/page-hero";
 import { ProductGrid } from "@/components/blocks/product-grid";
 import { SectionHead } from "@/components/blocks/section-head";
@@ -105,6 +106,8 @@ export default async function ProductsPage({ params }: Props) {
           </div>
         </div>
       </Section>
+
+      <SupplyTerms />
 
       <LeadCta />
     </>

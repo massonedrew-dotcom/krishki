@@ -29,6 +29,16 @@ Source: docs/brief-elit-konserva.docx, catalog pages in assets/reference/.
 ## Update 2026-11-02
 - Positioning requested by the client, relayed by the project owner: largest plant in Uzbekistan in this category, most modern production, highest quality. Used on the home and about pages. Source is the client's statement; no supporting document on file yet.
 
+## Update 2026-12-09 — terms of cooperation (factory document «Условия сотрудничества», via the project owner)
+- Production at the own plant in Kokand; orders on the client's request after the lot size is agreed.
+- Lids with the client's own logo: minimum 1 000 000 pcs.
+- Lead time: up to 30 calendar days when the needed tinplate is in stock; otherwise agreed individually.
+- Delivery: pickup from the plant warehouse in Kokand; delivery by a transport company discussed individually.
+  Wholesale clients across Uzbekistan and foreign partners.
+- Payment: 100 % prepayment by bank transfer to the company account; shipment after full payment.
+- Samples: for potential wholesale clients by prior agreement.
+- Open: the private-label page also says «СТМ — от 5 000 000 крышек»; ask whether that still holds next to the 1 000 000 logo minimum.
+
 ## Unanswered — ask again
 - 17: social links, exact production address and map pin
 - 18: consent to neural-network translation for uz/en with client review
