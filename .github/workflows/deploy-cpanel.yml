@@ -69,3 +69,6 @@ jobs:
           security: strict
           local-dir: ./apps/web/out/
           server-dir: ${{ secrets.FTP_DIR || './' }}
+          # No extension: the host's nginx serves .json itself, bypassing .htaccess; an extensionless
+          # dot-file goes to Apache, which denies it.
+          state-name: .ftp-deploy-sync-state
