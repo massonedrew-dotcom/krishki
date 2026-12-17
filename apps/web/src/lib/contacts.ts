@@ -14,6 +14,12 @@ export const CONTACT_DEFAULTS = {
   "contact.facebook": "https://www.facebook.com/krishkiuz/",
 } as const;
 
+/**
+ * The factory's organisation card on Yandex Maps (found 17 Dec 2026; the card lists the company phone
+ * +998 91 152-42-03). Not editable in the admin yet.
+ */
+export const MAP_URL = "https://yandex.uz/maps/org/159182468371/";
+
 export type ContactField = keyof typeof CONTACT_DEFAULTS;
 export const CONTACT_FIELDS = Object.keys(CONTACT_DEFAULTS) as ContactField[];
 
