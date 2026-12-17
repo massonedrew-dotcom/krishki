@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getContacts } from "@/lib/content/source";
+import { MAP_URL } from "@/lib/contacts";
 import { AUDIENCE_NAV, EXTRA_NAV, NAV, ORDER_HREF } from "@/lib/site";
 import { Container } from "./section";
 import { Wordmark } from "./wordmark";
@@ -78,6 +79,9 @@ export async function Footer() {
         <div className="md:col-span-3">
           <h2 className="caption">{t("footer.addressTitle")}</h2>
           <address className="mt-3 not-italic">{t("footer.address")}</address>
+          <a href={MAP_URL} target="_blank" rel="noopener noreferrer" className="link inline-flex min-h-11 items-center">
+            {t("footer.map")}
+          </a>
           {socials.length > 0 ? (
             <>
               <h2 className="caption mt-6">{t("footer.socialsTitle")}</h2>
