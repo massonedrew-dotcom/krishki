@@ -1,4 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { checkAdminRequest } from "@/lib/admin-proxy-guard";
+
+/** Set by the API on login (apps/api/app/routers/admin_deps.py). */
+const SESSION_COOKIE = "admin_session";
 
 type Context = { params: Promise<{ path: string[] }> };
 
@@ -22,6 +26,14 @@ async function forward(request: NextRequest, { params }: Context): Promise<NextR
       return NextResponse.json({ error: { code: "forbidden" } }, { status: 403 });
     }
   }
+
+  const rejected = checkAdminRequest({
+    method: request.method,
+    path,
+    contentLength: request.headers.get("content-length"),
+    hasSessionCookie: request.cookies.has(SESSION_COOKIE),
+  });
+  if (rejected) return NextResponse.json({ error: { code: rejected.code } }, { status: rejected.status });
 
   const headers = new Headers({ "X-Site-Key": siteKey });
   for (const name of ["cookie", "content-type", "x-csrf-token", "user-agent", "x-forwarded-for"]) {

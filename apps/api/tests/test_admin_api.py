@@ -162,16 +162,34 @@ async def test_login_locks_after_five_failures_and_alerts(app: FastAPI) -> None:
             json={"email": EMAIL, "password": PASSWORD, "totp": _code()},
             headers=headers(),
         )
-        # A different IP is locked out of the same account too.
+        # Another IP is not locked out: a stranger cannot lock the owner out of the account.
         other_ip = await client.post(
             "/v1/admin/auth/login",
             json={"email": EMAIL, "password": PASSWORD, "totp": _code()},
             headers=headers(ip="203.0.113.99"),
         )
     assert locked.status_code == 429
-    assert other_ip.status_code == 429
+    assert other_ip.status_code == 200
     sender = app.state.notifier._sender
     assert any("заблокирован" in sent["text"] for sent in sender.sent)
+
+
+async def test_login_caps_failures_per_ip_across_accounts(app: FastAPI) -> None:
+    async with client_for(app) as client:
+        for n in range(20):
+            body = {
+                "email": f"guess{n}@example.com",
+                "password": "wrong-password-123",
+                "totp": "000000",
+            }
+            response = await client.post("/v1/admin/auth/login", json=body, headers=headers())
+            assert response.status_code == 401
+        blocked = await client.post(
+            "/v1/admin/auth/login",
+            json={"email": EMAIL, "password": PASSWORD, "totp": _code()},
+            headers=headers(),
+        )
+    assert blocked.status_code == 429
 
 
 async def test_session_idle_and_absolute_expiry(app: FastAPI) -> None:

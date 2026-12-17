@@ -6,8 +6,9 @@
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		Permissions-Policy "camera=(), microphone=(), geolocation=()"
-		# Only frame-ancestors here; the full CSP with nonces is set by Next.js. Self: the admin preview frames the site.
-		Content-Security-Policy "frame-ancestors 'self'"
+		# Static CSP: Next inlines hydration scripts, so script-src needs 'unsafe-inline' until a nonce CSP
+		# is added in middleware. frame-ancestors 'self': the admin preview frames the site.
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://mc.yandex.ru https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://www.googletagmanager.com https://mc.yandex.ru; worker-src 'self' blob:; frame-src 'self' https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 		-Server
 	}
 
@@ -19,6 +20,14 @@
 
 	handle /api/* {
 		respond "Not found" 404
+	}
+
+	# Admin bridge: cap bodies before Next buffers them (photos are at most 15 MB).
+	handle /admin/api/* {
+		request_body {
+			max_size 16MB
+		}
+		reverse_proxy {$WEB_UPSTREAM:host.docker.internal:3000}
 	}
 
 	handle {
