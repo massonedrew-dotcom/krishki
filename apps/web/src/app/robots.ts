@@ -5,6 +5,8 @@ import { SITE_URL } from "@/lib/seo";
 export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
+  // NO_INDEX=1: a preview build, closed to every crawler.
+  if (process.env.NO_INDEX === "1") return { rules: [{ userAgent: "*", disallow: "/" }] };
   return {
     rules: [{ userAgent: "*", allow: "/", disallow: ["/bg-demo", "/admin"] }],
     sitemap: `${SITE_URL}/sitemap.xml`,
