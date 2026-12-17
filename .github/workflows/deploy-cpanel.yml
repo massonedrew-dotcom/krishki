@@ -1,0 +1,67 @@
+name: Deploy to cPanel
+
+# Static build of apps/web (same export as the Pages preview) uploaded to the cPanel
+# hosting over FTPS. Only changed files are sent after the first run.
+#
+# Secrets (GitHub → Settings → Secrets and variables → Actions):
+#   FTP_SERVER    FTP server from cPanel → FTP Accounts → Configure FTP Client
+#   FTP_USERNAME  full FTP login, e.g. deploy@krishki.uz
+#   FTP_PASSWORD  password of that FTP account
+#   FTP_DIR       optional: site folder relative to the FTP account root (default ./)
+# Until the secrets are set the upload step is skipped with a warning, not failed.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cpanel-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HAS_FTP: ${{ secrets.FTP_SERVER != '' && secrets.FTP_USERNAME != '' && secrets.FTP_PASSWORD != '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@d9184bf108216479bc5a137cc391f4d7b14c870b # v6.1.0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Static export cannot run middleware or route handlers; the root redirect is done by out/index.html below.
+      - run: rm -r apps/web/src/middleware.ts apps/web/src/app/admin apps/web/src/app/api apps/web/src/app/media
+      - run: pnpm --filter @krishki/web build
+        env:
+          GITHUB_PAGES: "1"
+          NEXT_PUBLIC_BASE_PATH: ""
+      - name: Root redirect
+        run: |
+          printf '%s\n' '<!doctype html><html lang="ru"><head><meta charset="utf-8">' \
+            '<meta http-equiv="refresh" content="0; url=/ru/"><title>ELIT KONSERVA</title>' \
+            '<script>location.replace(/^uz/i.test(navigator.language||"")?"/uz/":"/ru/")</script>' \
+            '</head><body><a href="/ru/">ELIT KONSERVA</a></body></html>' > apps/web/out/index.html
+
+      - name: FTP secrets missing, upload skipped
+        if: env.HAS_FTP != 'true'
+        run: echo "::warning::FTP_SERVER / FTP_USERNAME / FTP_PASSWORD are not set, the site was not uploaded."
+
+      - name: Upload over FTPS
+        if: env.HAS_FTP == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          # FTPS keeps the password and files encrypted. "loose" accepts the host's shared
+          # certificate (e.g. *.ahost.uz) instead of one issued for our domain.
+          protocol: ftps
+          security: loose
+          local-dir: ./apps/web/out/
+          server-dir: ${{ secrets.FTP_DIR || './' }}
