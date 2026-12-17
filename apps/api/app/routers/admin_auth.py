@@ -3,7 +3,7 @@ from datetime import UTC, datetime, timedelta
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Request, Response
-from sqlalchemy import delete, func, or_, select
+from sqlalchemy import delete, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import Settings
@@ -36,7 +36,12 @@ log = logging.getLogger(__name__)
 router = APIRouter(prefix="/v1/admin/auth", tags=["admin"], dependencies=[Depends(require_site)])
 
 ATTEMPT_WINDOW = timedelta(minutes=15)
+# Failures from one IP against one account. Counting by email alone would let anyone who knows the
+# owner's email keep them locked out; argon2 + TOTP make the account itself hard to brute-force.
 MAX_ATTEMPTS = 5
+# Caps across addresses: one IP trying many accounts, or many IPs trying one account.
+MAX_ATTEMPTS_PER_IP = 20
+MAX_ATTEMPTS_PER_EMAIL = 50
 
 
 def _me(admin: Admin, token: str, secret: str) -> AdminMe:
@@ -76,17 +81,24 @@ async def login(
     email_hash = hash_ip(payload.email, salt)
 
     now = datetime.now(UTC)
-    failed = (
+    # Serialise attempts per account so parallel bursts cannot all pass the count below.
+    await session.execute(select(func.pg_advisory_xact_lock(func.hashtext(email_hash))))
+    pair_failed, ip_failed, email_failed = (
         await session.execute(
-            select(func.count())
-            .select_from(LoginAttempt)
-            .where(
-                or_(LoginAttempt.email_hash == email_hash, LoginAttempt.ip_hash == ip_hash),
-                LoginAttempt.at > now - ATTEMPT_WINDOW,
-            )
+            select(
+                func.count().filter(
+                    LoginAttempt.email_hash == email_hash, LoginAttempt.ip_hash == ip_hash
+                ),
+                func.count().filter(LoginAttempt.ip_hash == ip_hash),
+                func.count().filter(LoginAttempt.email_hash == email_hash),
+            ).where(LoginAttempt.at > now - ATTEMPT_WINDOW)
         )
-    ).scalar_one()
-    if failed >= MAX_ATTEMPTS:
+    ).one()
+    if (
+        pair_failed >= MAX_ATTEMPTS
+        or ip_failed >= MAX_ATTEMPTS_PER_IP
+        or email_failed >= MAX_ATTEMPTS_PER_EMAIL
+    ):
         raise ApiError(429, "rate_limited", "Too many requests", {"Retry-After": "900"})
 
     admin = (
@@ -102,7 +114,7 @@ async def login(
     if admin is None or step is None:
         session.add(LoginAttempt(email_hash=email_hash, ip_hash=ip_hash))
         await session.commit()
-        if failed + 1 >= MAX_ATTEMPTS:
+        if pair_failed + 1 >= MAX_ATTEMPTS:
             log.warning("admin login locked", extra={"event": "admin_login_locked"})
             notifier: LeadNotifier = request.app.state.notifier
             await notifier.alert_admin(

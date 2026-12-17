@@ -47,6 +47,10 @@ jobs:
             '<meta http-equiv="refresh" content="0; url=/ru/"><title>ELIT KONSERVA</title>' \
             '<script>location.replace(/^uz/i.test(navigator.language||"")?"/uz/":"/ru/")</script>' \
             '</head><body><a href="/ru/">ELIT KONSERVA</a></body></html>' > apps/web/out/index.html
+          # https redirect, security headers, no directory listing, hidden dot-files
+          cp infra/cpanel/.htaccess apps/web/out/.htaccess
+          # Demo and internal pages are not part of the public site.
+          rm -rf apps/web/out/bg-demo apps/web/out/*/styleguide
 
       - name: FTP secrets missing, upload skipped
         if: env.HAS_FTP != 'true'
@@ -59,9 +63,9 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          # FTPS keeps the password and files encrypted. "loose" accepts the host's shared
-          # certificate (e.g. *.ahost.uz) instead of one issued for our domain.
+          # FTPS with certificate checks: FTP_SERVER must be the host name (uz04.ahost.uz),
+          # which the host's *.ahost.uz certificate covers.
           protocol: ftps
-          security: loose
+          security: strict
           local-dir: ./apps/web/out/
           server-dir: ${{ secrets.FTP_DIR || './' }}

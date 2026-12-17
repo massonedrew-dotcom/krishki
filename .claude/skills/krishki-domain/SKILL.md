@@ -8,7 +8,7 @@ description: Business facts, products, audiences, lead directions and content ru
 ## Company facts (source: current krishki.uz, confirm with client before launch)
 - Legal name: ООО «Elit Konserva». Founded 1996. Twist-Off production since 2016. Sealing rings since 2014. New SKO line «Елисейские крышки» since 2022.
 - Address: Республика Узбекистан, Ферганская область, г. Коканд, ул. Кипчок Арик, 98А.
-- Phones: +998 97 590-88-22, +998 91 152-42-03, +998 73 542-34-91. Email: info@krishki.uz. Telegram: @krishki_uz.
+- Phones: +998 99 033-33-09, +998 91 152-42-03, +998 97 590-88-22 (office). Source: docs/content-inventory.md. Email: info@krishki.uz. Telegram: @krishki_uz.
 - Partners on current site: Modesto, Оливьез, Hilol, Picolla, Sardoba, Ittifoq, Ibrat (logos need client permission).
 
 ## Products (source: client catalog, assets/reference/*.jpg — confirmed facts)

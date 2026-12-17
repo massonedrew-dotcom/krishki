@@ -8,10 +8,9 @@ on:
     branches: [main] # redesign-v4 shared the "pages" group and cancelled the main deploys; Pages only accepts main
   workflow_dispatch:
 
+# Only the deploy job gets Pages rights; the build job (pnpm install scripts) does not.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -20,6 +19,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read # configure-pages reads the site base path
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: pnpm/action-setup@d9184bf108216479bc5a137cc391f4d7b14c870b # v6.1.0
@@ -56,6 +58,10 @@ jobs:
             '<script>location.replace(/^uz/i.test(navigator.language||"")?"uz/":"ru/")</script>' \
             '</head><body><a href="ru/">ELIT KONSERVA</a></body></html>' > apps/web/out/index.html
           touch apps/web/out/.nojekyll
+          # Prototypes and the review hub stay out of search engines too (robots.txt under /krishki/ is ignored).
+          find apps/web/out/prototype* apps/web/out/review -name '*.html' -print0 \
+            | xargs -0 -r grep -L 'name="robots"' \
+            | xargs -r sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|I'
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: apps/web/out
@@ -63,6 +69,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

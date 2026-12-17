@@ -5,8 +5,10 @@ services:
     build: ../apps/api
     env_file: ../.env
     environment:
-      # Inside the compose network the database host is the service name.
-      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:?set in .env}:${POSTGRES_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
+      # Inside the compose network the database host is the service name. The API uses the
+      # data-only role from db/init; migrations run as the owner (see README).
+      DATABASE_URL: postgresql+asyncpg://${APP_DB_USER:?set in .env}:${APP_DB_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
+      MIGRATIONS_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:?set in .env}:${POSTGRES_PASSWORD:?set in .env}@db:5432/${POSTGRES_DB:?set in .env}
       MEDIA_DIR: /data/media
     volumes:
       - media_data:/data/media
@@ -23,8 +25,11 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:?set in .env}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
       POSTGRES_DB: ${POSTGRES_DB:?set in .env}
+      APP_DB_USER: ${APP_DB_USER:?set in .env}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?set in .env}
     volumes:
       - db_data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
       interval: 10s
