@@ -31,7 +31,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Pick<Props, "params">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
-  return { metadataBase: new URL(SITE_URL), title: t("title"), description: t("description") };
+  // NO_INDEX=1 keeps a preview build (GitHub Pages) out of search engines.
+  const robots = process.env.NO_INDEX === "1" ? { index: false, follow: false } : undefined;
+  return { metadataBase: new URL(SITE_URL), title: t("title"), description: t("description"), robots };
 }
 
 /** Sets html.m (motion on) before first paint unless the user asked for reduced motion. */

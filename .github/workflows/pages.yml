@@ -35,6 +35,7 @@ jobs:
       - run: pnpm --filter @krishki/web build
         env:
           GITHUB_PAGES: "1"
+          NO_INDEX: "1" # the preview stays out of search engines
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - name: Add prototype and root redirect
         run: |
