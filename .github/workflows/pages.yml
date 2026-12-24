@@ -62,7 +62,7 @@ jobs:
           find apps/web/out/prototype* apps/web/out/review -name '*.html' -print0 \
             | xargs -0 -r grep -L 'name="robots"' \
             | xargs -r sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow">|I'
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: apps/web/out
 
